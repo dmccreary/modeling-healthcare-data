@@ -4,10 +4,12 @@ description: "Remove any one of the five governance pillars and watch the beam i
 status: validated
 validated_date: 2026-09-08
 quality_score: 100
-image: /sims/data-governance-framework-pillars/data-governance-framework-pillars.png
-og:image: /sims/data-governance-framework-pillars/data-governance-framework-pillars.png
+image: sims/data-governance-framework-pillars/data-governance-framework-pillars.png
+og:image: sims/data-governance-framework-pillars/data-governance-framework-pillars.png
 library: p5.js
 bloom_level: Analyze
+social:
+   cards: false
 ---
 
 # Data Governance Framework Pillars

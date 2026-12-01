@@ -4,10 +4,12 @@ description: "Trace a client request through a FHIR server to its own database a
 status: validated
 validated_date: 2026-09-08
 quality_score: 100
-image: /sims/fhir-restful-api-request-response-flow/fhir-restful-api-request-response-flow.png
-og:image: /sims/fhir-restful-api-request-response-flow/fhir-restful-api-request-response-flow.png
+image: sims/fhir-restful-api-request-response-flow/fhir-restful-api-request-response-flow.png
+og:image: sims/fhir-restful-api-request-response-flow/fhir-restful-api-request-response-flow.png
 library: Mermaid
 bloom_level: Understand
+social:
+   cards: false
 ---
 
 # FHIR RESTful API Request-Response Flow

@@ -1,9 +1,9 @@
 ---
 title: "Provider Capacity Utilization Dashboard Chart"
 description: "Interactive Chart.js MicroSim for provider capacity utilization dashboard chart."
-image: /sims/provider-capacity-utilization-dashboard-chart/provider-capacity-utilization-dashboard-chart.png
-og:image: /sims/provider-capacity-utilization-dashboard-chart/provider-capacity-utilization-dashboard-chart.png
-twitter:image: /sims/provider-capacity-utilization-dashboard-chart/provider-capacity-utilization-dashboard-chart.png
+image: sims/provider-capacity-utilization-dashboard-chart/provider-capacity-utilization-dashboard-chart.png
+og:image: sims/provider-capacity-utilization-dashboard-chart/provider-capacity-utilization-dashboard-chart.png
+twitter:image: sims/provider-capacity-utilization-dashboard-chart/provider-capacity-utilization-dashboard-chart.png
 social:
    cards: false
 quality_score: 75

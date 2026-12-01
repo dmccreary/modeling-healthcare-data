@@ -1,9 +1,9 @@
 ---
 title: "Provider Network Fraud Detection Dashboard"
 description: "Interactive Chart.js MicroSim for provider network fraud detection dashboard."
-image: /sims/provider-network-fraud-detection-dashboard/provider-network-fraud-detection-dashboard.png
-og:image: /sims/provider-network-fraud-detection-dashboard/provider-network-fraud-detection-dashboard.png
-twitter:image: /sims/provider-network-fraud-detection-dashboard/provider-network-fraud-detection-dashboard.png
+image: sims/provider-network-fraud-detection-dashboard/provider-network-fraud-detection-dashboard.png
+og:image: sims/provider-network-fraud-detection-dashboard/provider-network-fraud-detection-dashboard.png
+twitter:image: sims/provider-network-fraud-detection-dashboard/provider-network-fraud-detection-dashboard.png
 social:
    cards: false
 quality_score: 75

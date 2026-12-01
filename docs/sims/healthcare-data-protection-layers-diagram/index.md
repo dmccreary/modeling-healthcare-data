@@ -1,9 +1,9 @@
 ---
 title: "Healthcare Data Protection Layers Diagram"
 description: "Interactive p5.js MicroSim for healthcare data protection layers diagram."
-image: /sims/healthcare-data-protection-layers-diagram/healthcare-data-protection-layers-diagram.png
-og:image: /sims/healthcare-data-protection-layers-diagram/healthcare-data-protection-layers-diagram.png
-twitter:image: /sims/healthcare-data-protection-layers-diagram/healthcare-data-protection-layers-diagram.png
+image: sims/healthcare-data-protection-layers-diagram/healthcare-data-protection-layers-diagram.png
+og:image: sims/healthcare-data-protection-layers-diagram/healthcare-data-protection-layers-diagram.png
+twitter:image: sims/healthcare-data-protection-layers-diagram/healthcare-data-protection-layers-diagram.png
 social:
    cards: false
 quality_score: 70

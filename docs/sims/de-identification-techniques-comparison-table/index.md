@@ -1,9 +1,9 @@
 ---
 title: "De-Identification Techniques Comparison Table"
 description: "Interactive p5.js MicroSim for de-identification techniques comparison table."
-image: /sims/de-identification-techniques-comparison-table/de-identification-techniques-comparison-table.png
-og:image: /sims/de-identification-techniques-comparison-table/de-identification-techniques-comparison-table.png
-twitter:image: /sims/de-identification-techniques-comparison-table/de-identification-techniques-comparison-table.png
+image: sims/de-identification-techniques-comparison-table/de-identification-techniques-comparison-table.png
+og:image: sims/de-identification-techniques-comparison-table/de-identification-techniques-comparison-table.png
+twitter:image: sims/de-identification-techniques-comparison-table/de-identification-techniques-comparison-table.png
 social:
    cards: false
 quality_score: 70

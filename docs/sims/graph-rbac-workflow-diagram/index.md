@@ -1,9 +1,9 @@
 ---
 title: "Graph RBAC Workflow Diagram"
 description: "Interactive Mermaid MicroSim for graph rbac workflow diagram."
-image: /sims/graph-rbac-workflow-diagram/graph-rbac-workflow-diagram.png
-og:image: /sims/graph-rbac-workflow-diagram/graph-rbac-workflow-diagram.png
-twitter:image: /sims/graph-rbac-workflow-diagram/graph-rbac-workflow-diagram.png
+image: sims/graph-rbac-workflow-diagram/graph-rbac-workflow-diagram.png
+og:image: sims/graph-rbac-workflow-diagram/graph-rbac-workflow-diagram.png
+twitter:image: sims/graph-rbac-workflow-diagram/graph-rbac-workflow-diagram.png
 social:
    cards: false
 quality_score: 75

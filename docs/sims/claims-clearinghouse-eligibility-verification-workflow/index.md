@@ -4,10 +4,12 @@ description: "Follow the administrative plumbing around claim adjudication -- el
 status: validated
 validated_date: 2026-09-08
 quality_score: 100
-image: /sims/claims-clearinghouse-eligibility-verification-workflow/claims-clearinghouse-eligibility-verification-workflow.png
-og:image: /sims/claims-clearinghouse-eligibility-verification-workflow/claims-clearinghouse-eligibility-verification-workflow.png
+image: sims/claims-clearinghouse-eligibility-verification-workflow/claims-clearinghouse-eligibility-verification-workflow.png
+og:image: sims/claims-clearinghouse-eligibility-verification-workflow/claims-clearinghouse-eligibility-verification-workflow.png
 library: Mermaid
 bloom_level: Understand
+social:
+   cards: false
 ---
 
 # Claims Clearinghouse and Eligibility Verification Workflow

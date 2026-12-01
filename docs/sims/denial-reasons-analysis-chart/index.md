@@ -1,9 +1,9 @@
 ---
 title: "Denial Reasons Analysis Chart"
 description: "Interactive Chart.js MicroSim for denial reasons analysis chart."
-image: /sims/denial-reasons-analysis-chart/denial-reasons-analysis-chart.png
-og:image: /sims/denial-reasons-analysis-chart/denial-reasons-analysis-chart.png
-twitter:image: /sims/denial-reasons-analysis-chart/denial-reasons-analysis-chart.png
+image: sims/denial-reasons-analysis-chart/denial-reasons-analysis-chart.png
+og:image: sims/denial-reasons-analysis-chart/denial-reasons-analysis-chart.png
+twitter:image: sims/denial-reasons-analysis-chart/denial-reasons-analysis-chart.png
 social:
    cards: false
 quality_score: 75

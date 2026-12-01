@@ -4,10 +4,12 @@ description: "Given a rendered labeled property graph, the learner can identify 
 status: validated
 validated_date: 2026-09-07
 quality_score: 100
-image: /sims/healthcare-graph-anatomy-explorer/healthcare-graph-anatomy-explorer.png
-og:image: /sims/healthcare-graph-anatomy-explorer/healthcare-graph-anatomy-explorer.png
+image: sims/healthcare-graph-anatomy-explorer/healthcare-graph-anatomy-explorer.png
+og:image: sims/healthcare-graph-anatomy-explorer/healthcare-graph-anatomy-explorer.png
 library: vis-network
 bloom_level: Understand
+social:
+   cards: false
 ---
 
 # Healthcare Graph Anatomy Explorer

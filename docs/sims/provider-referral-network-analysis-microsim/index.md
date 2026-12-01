@@ -1,9 +1,9 @@
 ---
 title: "Provider Referral Network Analysis MicroSim"
 description: "Interactive p5.js MicroSim for provider referral network analysis microsim."
-image: /sims/provider-referral-network-analysis-microsim/provider-referral-network-analysis-microsim.png
-og:image: /sims/provider-referral-network-analysis-microsim/provider-referral-network-analysis-microsim.png
-twitter:image: /sims/provider-referral-network-analysis-microsim/provider-referral-network-analysis-microsim.png
+image: sims/provider-referral-network-analysis-microsim/provider-referral-network-analysis-microsim.png
+og:image: sims/provider-referral-network-analysis-microsim/provider-referral-network-analysis-microsim.png
+twitter:image: sims/provider-referral-network-analysis-microsim/provider-referral-network-analysis-microsim.png
 social:
    cards: false
 quality_score: 70

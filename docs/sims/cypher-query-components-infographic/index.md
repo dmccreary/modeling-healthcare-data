@@ -1,9 +1,9 @@
 ---
 title: "Cypher Query Components Interactive Infographic"
 description: "Interactive p5.js MicroSim for cypher query components interactive infographic."
-image: /sims/cypher-query-components-infographic/cypher-query-components-infographic.png
-og:image: /sims/cypher-query-components-infographic/cypher-query-components-infographic.png
-twitter:image: /sims/cypher-query-components-infographic/cypher-query-components-infographic.png
+image: sims/cypher-query-components-infographic/cypher-query-components-infographic.png
+og:image: sims/cypher-query-components-infographic/cypher-query-components-infographic.png
+twitter:image: sims/cypher-query-components-infographic/cypher-query-components-infographic.png
 social:
    cards: false
 quality_score: 70

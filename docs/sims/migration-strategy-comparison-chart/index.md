@@ -1,9 +1,9 @@
 ---
 title: "Migration Strategy Comparison Chart"
 description: "Interactive Chart.js MicroSim for migration strategy comparison chart."
-image: /sims/migration-strategy-comparison-chart/migration-strategy-comparison-chart.png
-og:image: /sims/migration-strategy-comparison-chart/migration-strategy-comparison-chart.png
-twitter:image: /sims/migration-strategy-comparison-chart/migration-strategy-comparison-chart.png
+image: sims/migration-strategy-comparison-chart/migration-strategy-comparison-chart.png
+og:image: sims/migration-strategy-comparison-chart/migration-strategy-comparison-chart.png
+twitter:image: sims/migration-strategy-comparison-chart/migration-strategy-comparison-chart.png
 social:
    cards: false
 quality_score: 75

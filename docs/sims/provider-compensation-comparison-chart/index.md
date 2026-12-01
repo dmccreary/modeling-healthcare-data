@@ -1,9 +1,9 @@
 ---
 title: "Provider Compensation Comparison Chart"
 description: "Interactive Chart.js MicroSim for provider compensation comparison chart."
-image: /sims/provider-compensation-comparison-chart/provider-compensation-comparison-chart.png
-og:image: /sims/provider-compensation-comparison-chart/provider-compensation-comparison-chart.png
-twitter:image: /sims/provider-compensation-comparison-chart/provider-compensation-comparison-chart.png
+image: sims/provider-compensation-comparison-chart/provider-compensation-comparison-chart.png
+og:image: sims/provider-compensation-comparison-chart/provider-compensation-comparison-chart.png
+twitter:image: sims/provider-compensation-comparison-chart/provider-compensation-comparison-chart.png
 social:
    cards: false
 quality_score: 75

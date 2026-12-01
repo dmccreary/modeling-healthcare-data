@@ -4,10 +4,12 @@ description: "Read 26 weeks of a deployed model's rolling AUROC and separate ord
 status: validated
 validated_date: 2026-09-08
 quality_score: 100
-image: /sims/model-drift-detection-monitor/model-drift-detection-monitor.png
-og:image: /sims/model-drift-detection-monitor/model-drift-detection-monitor.png
+image: sims/model-drift-detection-monitor/model-drift-detection-monitor.png
+og:image: sims/model-drift-detection-monitor/model-drift-detection-monitor.png
 library: Chart.js
 bloom_level: Analyze
+social:
+   cards: false
 ---
 
 # Model Drift Detection Monitor

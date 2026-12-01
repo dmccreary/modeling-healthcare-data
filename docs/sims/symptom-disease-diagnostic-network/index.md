@@ -1,9 +1,9 @@
 ---
 title: "Symptom-Disease Diagnostic Network"
 description: "Interactive vis-network MicroSim for symptom-disease diagnostic network."
-image: /sims/symptom-disease-diagnostic-network/symptom-disease-diagnostic-network.png
-og:image: /sims/symptom-disease-diagnostic-network/symptom-disease-diagnostic-network.png
-twitter:image: /sims/symptom-disease-diagnostic-network/symptom-disease-diagnostic-network.png
+image: sims/symptom-disease-diagnostic-network/symptom-disease-diagnostic-network.png
+og:image: sims/symptom-disease-diagnostic-network/symptom-disease-diagnostic-network.png
+twitter:image: sims/symptom-disease-diagnostic-network/symptom-disease-diagnostic-network.png
 social:
    cards: false
 quality_score: 75

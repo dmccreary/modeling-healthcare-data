@@ -1,9 +1,9 @@
 ---
 title: "Clinical Encounter Workflow"
 description: "Interactive Mermaid MicroSim for clinical encounter workflow."
-image: /sims/clinical-encounter-workflow-diagram/clinical-encounter-workflow-diagram.png
-og:image: /sims/clinical-encounter-workflow-diagram/clinical-encounter-workflow-diagram.png
-twitter:image: /sims/clinical-encounter-workflow-diagram/clinical-encounter-workflow-diagram.png
+image: sims/clinical-encounter-workflow-diagram/clinical-encounter-workflow-diagram.png
+og:image: sims/clinical-encounter-workflow-diagram/clinical-encounter-workflow-diagram.png
+twitter:image: sims/clinical-encounter-workflow-diagram/clinical-encounter-workflow-diagram.png
 social:
    cards: false
 quality_score: 75

@@ -1,9 +1,9 @@
 ---
 title: "GSQL Accumulator Pattern MicroSim"
 description: "Interactive p5.js MicroSim for gsql accumulator pattern microsim."
-image: /sims/gsql-accumulator-pattern-microsim/gsql-accumulator-pattern-microsim.png
-og:image: /sims/gsql-accumulator-pattern-microsim/gsql-accumulator-pattern-microsim.png
-twitter:image: /sims/gsql-accumulator-pattern-microsim/gsql-accumulator-pattern-microsim.png
+image: sims/gsql-accumulator-pattern-microsim/gsql-accumulator-pattern-microsim.png
+og:image: sims/gsql-accumulator-pattern-microsim/gsql-accumulator-pattern-microsim.png
+twitter:image: sims/gsql-accumulator-pattern-microsim/gsql-accumulator-pattern-microsim.png
 social:
    cards: false
 quality_score: 70

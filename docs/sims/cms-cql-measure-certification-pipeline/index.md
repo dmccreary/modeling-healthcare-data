@@ -4,10 +4,12 @@ description: "Sequence the CMS authoring, testing, compilation, and certificatio
 status: validated
 validated_date: 2026-09-08
 quality_score: 100
-image: /sims/cms-cql-measure-certification-pipeline/cms-cql-measure-certification-pipeline.png
-og:image: /sims/cms-cql-measure-certification-pipeline/cms-cql-measure-certification-pipeline.png
+image: sims/cms-cql-measure-certification-pipeline/cms-cql-measure-certification-pipeline.png
+og:image: sims/cms-cql-measure-certification-pipeline/cms-cql-measure-certification-pipeline.png
 library: vis-timeline
 bloom_level: Understand
+social:
+   cards: false
 ---
 
 # CMS CQL Measure Development and Certification Pipeline

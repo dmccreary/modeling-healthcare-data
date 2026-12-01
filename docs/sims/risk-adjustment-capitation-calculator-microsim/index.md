@@ -1,9 +1,9 @@
 ---
 title: "Risk Adjustment and Capitation Calculator MicroSim"
 description: "Interactive p5.js MicroSim for risk adjustment and capitation calculator microsim."
-image: /sims/risk-adjustment-capitation-calculator-microsim/risk-adjustment-capitation-calculator-microsim.png
-og:image: /sims/risk-adjustment-capitation-calculator-microsim/risk-adjustment-capitation-calculator-microsim.png
-twitter:image: /sims/risk-adjustment-capitation-calculator-microsim/risk-adjustment-capitation-calculator-microsim.png
+image: sims/risk-adjustment-capitation-calculator-microsim/risk-adjustment-capitation-calculator-microsim.png
+og:image: sims/risk-adjustment-capitation-calculator-microsim/risk-adjustment-capitation-calculator-microsim.png
+twitter:image: sims/risk-adjustment-capitation-calculator-microsim/risk-adjustment-capitation-calculator-microsim.png
 social:
    cards: false
 quality_score: 70

@@ -4,10 +4,12 @@ description: "Trace one care-coordination task through a six-lane multi-agent wo
 status: validated
 validated_date: 2026-09-08
 quality_score: 100
-image: /sims/agentic-clinical-workflow-orchestrator/agentic-clinical-workflow-orchestrator.png
-og:image: /sims/agentic-clinical-workflow-orchestrator/agentic-clinical-workflow-orchestrator.png
+image: sims/agentic-clinical-workflow-orchestrator/agentic-clinical-workflow-orchestrator.png
+og:image: sims/agentic-clinical-workflow-orchestrator/agentic-clinical-workflow-orchestrator.png
 library: Mermaid
 bloom_level: Analyze
+social:
+   cards: false
 ---
 
 # Agentic Clinical Workflow Orchestrator

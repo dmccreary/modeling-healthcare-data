@@ -1,9 +1,9 @@
 ---
 title: "RAG Architecture for Clinical Decision Support"
 description: "Interactive p5.js MicroSim for rag architecture for clinical decision support."
-image: /sims/rag-architecture-clinical-decision-support/rag-architecture-clinical-decision-support.png
-og:image: /sims/rag-architecture-clinical-decision-support/rag-architecture-clinical-decision-support.png
-twitter:image: /sims/rag-architecture-clinical-decision-support/rag-architecture-clinical-decision-support.png
+image: sims/rag-architecture-clinical-decision-support/rag-architecture-clinical-decision-support.png
+og:image: sims/rag-architecture-clinical-decision-support/rag-architecture-clinical-decision-support.png
+twitter:image: sims/rag-architecture-clinical-decision-support/rag-architecture-clinical-decision-support.png
 social:
    cards: false
 quality_score: 70

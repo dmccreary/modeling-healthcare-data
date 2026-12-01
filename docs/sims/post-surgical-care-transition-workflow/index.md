@@ -4,11 +4,13 @@ description: "Trace a surgical care transition and isolate the four graph-visibl
 status: validated
 validated_date: 2026-09-07
 quality_score: 100
-image: /sims/post-surgical-care-transition-workflow/post-surgical-care-transition-workflow.png
-og:image: /sims/post-surgical-care-transition-workflow/post-surgical-care-transition-workflow.png
-twitter:image: /sims/post-surgical-care-transition-workflow/post-surgical-care-transition-workflow.png
+image: sims/post-surgical-care-transition-workflow/post-surgical-care-transition-workflow.png
+og:image: sims/post-surgical-care-transition-workflow/post-surgical-care-transition-workflow.png
+twitter:image: sims/post-surgical-care-transition-workflow/post-surgical-care-transition-workflow.png
 library: vis-network
 bloom_level: Analyze
+social:
+   cards: false
 ---
 
 # Post-Surgical Care Transition Workflow

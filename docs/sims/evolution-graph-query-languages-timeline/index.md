@@ -1,9 +1,9 @@
 ---
 title: "Evolution of Graph Query Languages Timeline"
 description: "Interactive vis-timeline MicroSim for evolution of graph query languages timeline."
-image: /sims/evolution-graph-query-languages-timeline/evolution-graph-query-languages-timeline.png
-og:image: /sims/evolution-graph-query-languages-timeline/evolution-graph-query-languages-timeline.png
-twitter:image: /sims/evolution-graph-query-languages-timeline/evolution-graph-query-languages-timeline.png
+image: sims/evolution-graph-query-languages-timeline/evolution-graph-query-languages-timeline.png
+og:image: sims/evolution-graph-query-languages-timeline/evolution-graph-query-languages-timeline.png
+twitter:image: sims/evolution-graph-query-languages-timeline/evolution-graph-query-languages-timeline.png
 social:
    cards: false
 quality_score: 75

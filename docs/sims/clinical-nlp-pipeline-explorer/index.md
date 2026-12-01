@@ -4,10 +4,12 @@ description: "Step a clinical note through named entity recognition, classificat
 status: validated
 validated_date: 2026-09-08
 quality_score: 100
-image: /sims/clinical-nlp-pipeline-explorer/clinical-nlp-pipeline-explorer.png
-og:image: /sims/clinical-nlp-pipeline-explorer/clinical-nlp-pipeline-explorer.png
+image: sims/clinical-nlp-pipeline-explorer/clinical-nlp-pipeline-explorer.png
+og:image: sims/clinical-nlp-pipeline-explorer/clinical-nlp-pipeline-explorer.png
 library: Mermaid
 bloom_level: Apply
+social:
+   cards: false
 ---
 
 # Clinical NLP Pipeline Explorer

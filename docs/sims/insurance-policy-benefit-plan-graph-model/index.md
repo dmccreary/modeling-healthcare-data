@@ -1,9 +1,9 @@
 ---
 title: "Insurance Policy and Benefit Plan Graph Model"
 description: "Interactive vis-network MicroSim for insurance policy and benefit plan graph model."
-image: /sims/insurance-policy-benefit-plan-graph-model/insurance-policy-benefit-plan-graph-model.png
-og:image: /sims/insurance-policy-benefit-plan-graph-model/insurance-policy-benefit-plan-graph-model.png
-twitter:image: /sims/insurance-policy-benefit-plan-graph-model/insurance-policy-benefit-plan-graph-model.png
+image: sims/insurance-policy-benefit-plan-graph-model/insurance-policy-benefit-plan-graph-model.png
+og:image: sims/insurance-policy-benefit-plan-graph-model/insurance-policy-benefit-plan-graph-model.png
+twitter:image: sims/insurance-policy-benefit-plan-graph-model/insurance-policy-benefit-plan-graph-model.png
 social:
    cards: false
 quality_score: 75

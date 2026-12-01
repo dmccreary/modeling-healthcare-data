@@ -1,9 +1,9 @@
 ---
 title: "Patient Identifier Graph Model"
 description: "Interactive vis-network MicroSim for patient identifier graph model."
-image: /sims/patient-identifier-graph-model/patient-identifier-graph-model.png
-og:image: /sims/patient-identifier-graph-model/patient-identifier-graph-model.png
-twitter:image: /sims/patient-identifier-graph-model/patient-identifier-graph-model.png
+image: sims/patient-identifier-graph-model/patient-identifier-graph-model.png
+og:image: sims/patient-identifier-graph-model/patient-identifier-graph-model.png
+twitter:image: sims/patient-identifier-graph-model/patient-identifier-graph-model.png
 social:
    cards: false
 quality_score: 75

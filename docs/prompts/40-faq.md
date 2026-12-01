@@ -2311,7 +2311,7 @@
      publishing professional educational materials using MkDocs with the Material theme.
      The course emphasizes practical, hands-on skills for educators, instructional designers, and content creators who want to
      harness the power of AI to produce high-quality educational materials efficiently. See the [course 
-     description](course-description.md) for complete details.
+     description](../course-description.md) for complete details.
      … +1306 lines (ctrl+o to expand)
 
 ⏺ Now I'll generate the chatbot training JSON file with structured data for RAG integration:

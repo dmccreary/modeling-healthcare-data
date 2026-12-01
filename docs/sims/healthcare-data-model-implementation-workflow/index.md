@@ -1,9 +1,9 @@
 ---
 title: "Healthcare Data Model Implementation Workflow"
 description: "Interactive Mermaid MicroSim for healthcare data model implementation workflow."
-image: /sims/healthcare-data-model-implementation-workflow/healthcare-data-model-implementation-workflow.png
-og:image: /sims/healthcare-data-model-implementation-workflow/healthcare-data-model-implementation-workflow.png
-twitter:image: /sims/healthcare-data-model-implementation-workflow/healthcare-data-model-implementation-workflow.png
+image: sims/healthcare-data-model-implementation-workflow/healthcare-data-model-implementation-workflow.png
+og:image: sims/healthcare-data-model-implementation-workflow/healthcare-data-model-implementation-workflow.png
+twitter:image: sims/healthcare-data-model-implementation-workflow/healthcare-data-model-implementation-workflow.png
 social:
    cards: false
 quality_score: 75

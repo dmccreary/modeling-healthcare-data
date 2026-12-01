@@ -1,9 +1,9 @@
 ---
 title: "Network Community Detection Interactive Graph Model"
 description: "Interactive vis-network MicroSim for network community detection interactive graph model."
-image: /sims/network-community-detection-graph-model/network-community-detection-graph-model.png
-og:image: /sims/network-community-detection-graph-model/network-community-detection-graph-model.png
-twitter:image: /sims/network-community-detection-graph-model/network-community-detection-graph-model.png
+image: sims/network-community-detection-graph-model/network-community-detection-graph-model.png
+og:image: sims/network-community-detection-graph-model/network-community-detection-graph-model.png
+twitter:image: sims/network-community-detection-graph-model/network-community-detection-graph-model.png
 social:
    cards: false
 quality_score: 75

@@ -1,9 +1,9 @@
 ---
 title: "Project Complexity Comparison Table"
 description: "Interactive Chart.js MicroSim for project complexity comparison table."
-image: /sims/project-complexity-comparison-table/project-complexity-comparison-table.png
-og:image: /sims/project-complexity-comparison-table/project-complexity-comparison-table.png
-twitter:image: /sims/project-complexity-comparison-table/project-complexity-comparison-table.png
+image: sims/project-complexity-comparison-table/project-complexity-comparison-table.png
+og:image: sims/project-complexity-comparison-table/project-complexity-comparison-table.png
+twitter:image: sims/project-complexity-comparison-table/project-complexity-comparison-table.png
 social:
    cards: false
 quality_score: 75

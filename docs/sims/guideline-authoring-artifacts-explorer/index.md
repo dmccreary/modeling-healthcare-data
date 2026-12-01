@@ -4,10 +4,12 @@ description: "See one diabetes-screening rule as narrative, decision table, flow
 status: validated
 validated_date: 2026-09-08
 quality_score: 100
-image: /sims/guideline-authoring-artifacts-explorer/guideline-authoring-artifacts-explorer.png
-og:image: /sims/guideline-authoring-artifacts-explorer/guideline-authoring-artifacts-explorer.png
+image: sims/guideline-authoring-artifacts-explorer/guideline-authoring-artifacts-explorer.png
+og:image: sims/guideline-authoring-artifacts-explorer/guideline-authoring-artifacts-explorer.png
 library: vis-network
 bloom_level: Analyze
+social:
+   cards: false
 ---
 
 # Guideline Authoring Artifacts Explorer

@@ -1,9 +1,9 @@
 ---
 title: "Data Integration Flow Interactive Infographic"
 description: "Interactive p5.js MicroSim for data integration flow interactive infographic."
-image: /sims/data-integration-flow-infographic/data-integration-flow-infographic.png
-og:image: /sims/data-integration-flow-infographic/data-integration-flow-infographic.png
-twitter:image: /sims/data-integration-flow-infographic/data-integration-flow-infographic.png
+image: sims/data-integration-flow-infographic/data-integration-flow-infographic.png
+og:image: sims/data-integration-flow-infographic/data-integration-flow-infographic.png
+twitter:image: sims/data-integration-flow-infographic/data-integration-flow-infographic.png
 social:
    cards: false
 quality_score: 70

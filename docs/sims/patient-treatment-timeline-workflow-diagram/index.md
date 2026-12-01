@@ -1,9 +1,9 @@
 ---
 title: "Patient Treatment Timeline Workflow Diagram"
 description: "Interactive Mermaid MicroSim for patient treatment timeline workflow diagram."
-image: /sims/patient-treatment-timeline-workflow-diagram/patient-treatment-timeline-workflow-diagram.png
-og:image: /sims/patient-treatment-timeline-workflow-diagram/patient-treatment-timeline-workflow-diagram.png
-twitter:image: /sims/patient-treatment-timeline-workflow-diagram/patient-treatment-timeline-workflow-diagram.png
+image: sims/patient-treatment-timeline-workflow-diagram/patient-treatment-timeline-workflow-diagram.png
+og:image: sims/patient-treatment-timeline-workflow-diagram/patient-treatment-timeline-workflow-diagram.png
+twitter:image: sims/patient-treatment-timeline-workflow-diagram/patient-treatment-timeline-workflow-diagram.png
 social:
    cards: false
 quality_score: 75

@@ -4,10 +4,12 @@ description: "Change a binding strength and watch three incoming LOINC codes be 
 status: validated
 validated_date: 2026-09-08
 quality_score: 100
-image: /sims/terminology-binding-explorer/terminology-binding-explorer.png
-og:image: /sims/terminology-binding-explorer/terminology-binding-explorer.png
+image: sims/terminology-binding-explorer/terminology-binding-explorer.png
+og:image: sims/terminology-binding-explorer/terminology-binding-explorer.png
 library: vis-network
 bloom_level: Apply
+social:
+   cards: false
 ---
 
 # CodeSystem, ValueSet, and Terminology Binding Explorer

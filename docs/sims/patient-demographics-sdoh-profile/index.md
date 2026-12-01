@@ -4,10 +4,12 @@ description: "Given a patient node with demographic properties and connected SDO
 status: validated
 validated_date: 2026-09-07
 quality_score: 100
-image: /sims/patient-demographics-sdoh-profile/patient-demographics-sdoh-profile.png
-og:image: /sims/patient-demographics-sdoh-profile/patient-demographics-sdoh-profile.png
+image: sims/patient-demographics-sdoh-profile/patient-demographics-sdoh-profile.png
+og:image: sims/patient-demographics-sdoh-profile/patient-demographics-sdoh-profile.png
 library: vis-network
 bloom_level: Understand
+social:
+   cards: false
 ---
 
 # Patient Demographics and SDOH Profile

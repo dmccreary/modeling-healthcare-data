@@ -1,9 +1,9 @@
 ---
 title: "Patient Outcome Metrics Dashboard Chart"
 description: "Interactive Chart.js MicroSim for patient outcome metrics dashboard chart."
-image: /sims/patient-outcome-metrics-dashboard-chart/patient-outcome-metrics-dashboard-chart.png
-og:image: /sims/patient-outcome-metrics-dashboard-chart/patient-outcome-metrics-dashboard-chart.png
-twitter:image: /sims/patient-outcome-metrics-dashboard-chart/patient-outcome-metrics-dashboard-chart.png
+image: sims/patient-outcome-metrics-dashboard-chart/patient-outcome-metrics-dashboard-chart.png
+og:image: sims/patient-outcome-metrics-dashboard-chart/patient-outcome-metrics-dashboard-chart.png
+twitter:image: sims/patient-outcome-metrics-dashboard-chart/patient-outcome-metrics-dashboard-chart.png
 social:
    cards: false
 quality_score: 75

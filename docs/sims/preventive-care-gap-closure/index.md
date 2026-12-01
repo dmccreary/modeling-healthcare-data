@@ -1,9 +1,9 @@
 ---
 title: "Preventive Care Gap Closure MicroSim"
 description: "Interactive p5.js MicroSim for preventive care gap closure microsim."
-image: /sims/preventive-care-gap-closure/preventive-care-gap-closure.png
-og:image: /sims/preventive-care-gap-closure/preventive-care-gap-closure.png
-twitter:image: /sims/preventive-care-gap-closure/preventive-care-gap-closure.png
+image: sims/preventive-care-gap-closure/preventive-care-gap-closure.png
+og:image: sims/preventive-care-gap-closure/preventive-care-gap-closure.png
+twitter:image: sims/preventive-care-gap-closure/preventive-care-gap-closure.png
 social:
    cards: false
 quality_score: 70

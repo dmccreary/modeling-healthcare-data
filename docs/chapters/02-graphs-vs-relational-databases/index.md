@@ -1,5 +1,5 @@
 ---
-title: Data Modeling: Graphs vs. Relational Databases
+title: "Data Modeling: Graphs vs. Relational Databases"
 description: Contrasts graph data modeling with relational database concepts (schemas, normalization, foreign keys, joins) and introduces schema-on-read, the property graph model, and alternative graph formats.
 generated_by: claude skill chapter-content-generator
 date: 2026-09-07 14:08:39

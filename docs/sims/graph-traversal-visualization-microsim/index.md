@@ -1,9 +1,9 @@
 ---
 title: "Graph Traversal Visualization MicroSim"
 description: "Interactive p5.js MicroSim for graph traversal visualization microsim."
-image: /sims/graph-traversal-visualization-microsim/graph-traversal-visualization-microsim.png
-og:image: /sims/graph-traversal-visualization-microsim/graph-traversal-visualization-microsim.png
-twitter:image: /sims/graph-traversal-visualization-microsim/graph-traversal-visualization-microsim.png
+image: sims/graph-traversal-visualization-microsim/graph-traversal-visualization-microsim.png
+og:image: sims/graph-traversal-visualization-microsim/graph-traversal-visualization-microsim.png
+twitter:image: sims/graph-traversal-visualization-microsim/graph-traversal-visualization-microsim.png
 social:
    cards: false
 quality_score: 70

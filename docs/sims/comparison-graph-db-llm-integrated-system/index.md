@@ -1,9 +1,9 @@
 ---
 title: "Comparison: Graph DB vs LLM vs Integrated System"
 description: "Interactive Chart.js MicroSim for comparison: graph db vs llm vs integrated system."
-image: /sims/comparison-graph-db-llm-integrated-system/comparison-graph-db-llm-integrated-system.png
-og:image: /sims/comparison-graph-db-llm-integrated-system/comparison-graph-db-llm-integrated-system.png
-twitter:image: /sims/comparison-graph-db-llm-integrated-system/comparison-graph-db-llm-integrated-system.png
+image: sims/comparison-graph-db-llm-integrated-system/comparison-graph-db-llm-integrated-system.png
+og:image: sims/comparison-graph-db-llm-integrated-system/comparison-graph-db-llm-integrated-system.png
+twitter:image: sims/comparison-graph-db-llm-integrated-system/comparison-graph-db-llm-integrated-system.png
 social:
    cards: false
 quality_score: 75

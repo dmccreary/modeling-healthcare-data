@@ -1,9 +1,9 @@
 ---
 title: "Medication Effectiveness Comparison MicroSim"
 description: "Interactive p5.js MicroSim for medication effectiveness comparison microsim."
-image: /sims/medication-effectiveness-comparison-microsim/medication-effectiveness-comparison-microsim.png
-og:image: /sims/medication-effectiveness-comparison-microsim/medication-effectiveness-comparison-microsim.png
-twitter:image: /sims/medication-effectiveness-comparison-microsim/medication-effectiveness-comparison-microsim.png
+image: sims/medication-effectiveness-comparison-microsim/medication-effectiveness-comparison-microsim.png
+og:image: sims/medication-effectiveness-comparison-microsim/medication-effectiveness-comparison-microsim.png
+twitter:image: sims/medication-effectiveness-comparison-microsim/medication-effectiveness-comparison-microsim.png
 social:
    cards: false
 quality_score: 70

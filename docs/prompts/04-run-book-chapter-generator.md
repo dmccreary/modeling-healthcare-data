@@ -135,10 +135,10 @@ If you'd like any changes, please specify:
     # Chapters
     This textbook is organized into 12 chapters covering 200 concepts in graph-based healthcare data modeling.
     ## Chapter Overview
-    1. [Graph Theory and Database Foundations](../chapters/01-graph-theory-database-foundations/index.md) - Introduces fundamental graph theory concepts, nodes, edges,
+    1. [Graph Theory and Database Foundations](../chapters-archive-200concept/01-graph-theory-database-foundations/index.md) - Introduces fundamental graph theory concepts, nodes, edges,
     labeled property graphs, directed acyclic graphs, graph traversal, and relational database concepts that serve as prerequisites for healthcare graph
     modeling.
-    2. [Introduction to Healthcare Systems](../chapters02-intro-to-healthcare-systems/index.md) - Covers healthcare system fundamentals including cost models
+    2. [Introduction to Healthcare Systems](../chapters-archive-200concept/02-intro-to-healthcare-systems/index.md) - Covers healthcare system fundamentals including cost models
     (fee-for-service vs value-based care), healthcare stakeholders (patients, providers, payers), medical coding systems (ICD, CPT, HCPCS, Drug Codes),
     electronic health records, and healthcare interoperability.
     … +28 lines (ctrl+o to expand)

@@ -4,10 +4,12 @@ description: "Given the same four healthcare facts modeled two ways, the learner
 status: validated
 validated_date: 2026-09-07
 quality_score: 100
-image: /sims/relational-vs-graph-data-model-comparison/relational-vs-graph-data-model-comparison.png
-og:image: /sims/relational-vs-graph-data-model-comparison/relational-vs-graph-data-model-comparison.png
+image: sims/relational-vs-graph-data-model-comparison/relational-vs-graph-data-model-comparison.png
+og:image: sims/relational-vs-graph-data-model-comparison/relational-vs-graph-data-model-comparison.png
 library: p5.js
 bloom_level: Analyze
+social:
+   cards: false
 ---
 
 # Relational vs. Graph Data Model Side-by-Side

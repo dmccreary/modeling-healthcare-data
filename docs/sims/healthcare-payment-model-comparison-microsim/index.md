@@ -1,9 +1,9 @@
 ---
 title: "Healthcare Payment Model Comparison MicroSim"
 description: "Interactive p5.js MicroSim for healthcare payment model comparison microsim."
-image: /sims/healthcare-payment-model-comparison-microsim/healthcare-payment-model-comparison-microsim.png
-og:image: /sims/healthcare-payment-model-comparison-microsim/healthcare-payment-model-comparison-microsim.png
-twitter:image: /sims/healthcare-payment-model-comparison-microsim/healthcare-payment-model-comparison-microsim.png
+image: sims/healthcare-payment-model-comparison-microsim/healthcare-payment-model-comparison-microsim.png
+og:image: sims/healthcare-payment-model-comparison-microsim/healthcare-payment-model-comparison-microsim.png
+twitter:image: sims/healthcare-payment-model-comparison-microsim/healthcare-payment-model-comparison-microsim.png
 social:
    cards: false
 quality_score: 70

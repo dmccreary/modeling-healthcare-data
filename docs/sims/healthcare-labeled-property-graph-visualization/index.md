@@ -1,9 +1,9 @@
 ---
 title: "Healthcare Labeled Property Graph Visualization"
 description: "Interactive vis-network MicroSim for healthcare labeled property graph visualization."
-image: /sims/healthcare-labeled-property-graph-visualization/healthcare-labeled-property-graph-visualization.png
-og:image: /sims/healthcare-labeled-property-graph-visualization/healthcare-labeled-property-graph-visualization.png
-twitter:image: /sims/healthcare-labeled-property-graph-visualization/healthcare-labeled-property-graph-visualization.png
+image: sims/healthcare-labeled-property-graph-visualization/healthcare-labeled-property-graph-visualization.png
+og:image: sims/healthcare-labeled-property-graph-visualization/healthcare-labeled-property-graph-visualization.png
+twitter:image: sims/healthcare-labeled-property-graph-visualization/healthcare-labeled-property-graph-visualization.png
 social:
    cards: false
 quality_score: 75

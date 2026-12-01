@@ -1,9 +1,9 @@
 ---
 title: "Healthcare RBAC Graph Data Model"
 description: "Interactive vis-network MicroSim for healthcare rbac graph data model."
-image: /sims/healthcare-rbac-graph-data-model/healthcare-rbac-graph-data-model.png
-og:image: /sims/healthcare-rbac-graph-data-model/healthcare-rbac-graph-data-model.png
-twitter:image: /sims/healthcare-rbac-graph-data-model/healthcare-rbac-graph-data-model.png
+image: sims/healthcare-rbac-graph-data-model/healthcare-rbac-graph-data-model.png
+og:image: sims/healthcare-rbac-graph-data-model/healthcare-rbac-graph-data-model.png
+twitter:image: sims/healthcare-rbac-graph-data-model/healthcare-rbac-graph-data-model.png
 social:
    cards: false
 quality_score: 75

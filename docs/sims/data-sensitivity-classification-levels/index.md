@@ -4,10 +4,12 @@ description: "Sort eight healthcare data elements into four sensitivity tiers by
 status: validated
 validated_date: 2026-09-08
 quality_score: 100
-image: /sims/data-sensitivity-classification-levels/data-sensitivity-classification-levels.png
-og:image: /sims/data-sensitivity-classification-levels/data-sensitivity-classification-levels.png
+image: sims/data-sensitivity-classification-levels/data-sensitivity-classification-levels.png
+og:image: sims/data-sensitivity-classification-levels/data-sensitivity-classification-levels.png
 library: p5.js
 bloom_level: Apply
+social:
+   cards: false
 ---
 
 # Healthcare Data Sensitivity Classification Levels

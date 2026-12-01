@@ -4,10 +4,12 @@ description: "Sequence the five incident response stages against a running insid
 status: validated
 validated_date: 2026-09-08
 quality_score: 100
-image: /sims/security-incident-response-lifecycle/security-incident-response-lifecycle.png
-og:image: /sims/security-incident-response-lifecycle/security-incident-response-lifecycle.png
+image: sims/security-incident-response-lifecycle/security-incident-response-lifecycle.png
+og:image: sims/security-incident-response-lifecycle/security-incident-response-lifecycle.png
 library: Mermaid
 bloom_level: Understand
+social:
+   cards: false
 ---
 
 # Security Incident Response Lifecycle

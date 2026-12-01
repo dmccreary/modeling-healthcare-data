@@ -1,9 +1,9 @@
 ---
 title: "Graph-Based Fraud Detection Algorithm Workflow"
 description: "Interactive Mermaid MicroSim for graph-based fraud detection algorithm workflow."
-image: /sims/graph-based-fraud-detection-algorithm-workflow/graph-based-fraud-detection-algorithm-workflow.png
-og:image: /sims/graph-based-fraud-detection-algorithm-workflow/graph-based-fraud-detection-algorithm-workflow.png
-twitter:image: /sims/graph-based-fraud-detection-algorithm-workflow/graph-based-fraud-detection-algorithm-workflow.png
+image: sims/graph-based-fraud-detection-algorithm-workflow/graph-based-fraud-detection-algorithm-workflow.png
+og:image: sims/graph-based-fraud-detection-algorithm-workflow/graph-based-fraud-detection-algorithm-workflow.png
+twitter:image: sims/graph-based-fraud-detection-algorithm-workflow/graph-based-fraud-detection-algorithm-workflow.png
 social:
    cards: false
 quality_score: 75

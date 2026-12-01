@@ -4,10 +4,12 @@ description: "Split five claim lines into payer reimbursement, member coinsuranc
 status: validated
 validated_date: 2026-09-08
 quality_score: 100
-image: /sims/allowed-amount-reimbursement-breakdown-chart/allowed-amount-reimbursement-breakdown-chart.png
-og:image: /sims/allowed-amount-reimbursement-breakdown-chart/allowed-amount-reimbursement-breakdown-chart.png
+image: sims/allowed-amount-reimbursement-breakdown-chart/allowed-amount-reimbursement-breakdown-chart.png
+og:image: sims/allowed-amount-reimbursement-breakdown-chart/allowed-amount-reimbursement-breakdown-chart.png
 library: Chart.js
 bloom_level: Apply
+social:
+   cards: false
 ---
 
 # Allowed Amount and Reimbursement Breakdown Chart

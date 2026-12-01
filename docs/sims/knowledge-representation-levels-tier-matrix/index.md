@@ -4,10 +4,12 @@ description: "Locate any clinical knowledge artifact by both its representation 
 status: validated
 validated_date: 2026-09-08
 quality_score: 100
-image: /sims/knowledge-representation-levels-tier-matrix/knowledge-representation-levels-tier-matrix.png
-og:image: /sims/knowledge-representation-levels-tier-matrix/knowledge-representation-levels-tier-matrix.png
+image: sims/knowledge-representation-levels-tier-matrix/knowledge-representation-levels-tier-matrix.png
+og:image: sims/knowledge-representation-levels-tier-matrix/knowledge-representation-levels-tier-matrix.png
 library: p5.js
 bloom_level: Analyze
+social:
+   cards: false
 ---
 
 # Knowledge Representation Levels by Functional Tier Matrix

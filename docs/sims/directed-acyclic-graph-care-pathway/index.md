@@ -1,9 +1,9 @@
 ---
 title: "Directed Acyclic Graph Example: Care Pathway"
 description: "Interactive p5.js MicroSim for directed acyclic graph example: care pathway."
-image: /sims/directed-acyclic-graph-care-pathway/directed-acyclic-graph-care-pathway.png
-og:image: /sims/directed-acyclic-graph-care-pathway/directed-acyclic-graph-care-pathway.png
-twitter:image: /sims/directed-acyclic-graph-care-pathway/directed-acyclic-graph-care-pathway.png
+image: sims/directed-acyclic-graph-care-pathway/directed-acyclic-graph-care-pathway.png
+og:image: sims/directed-acyclic-graph-care-pathway/directed-acyclic-graph-care-pathway.png
+twitter:image: sims/directed-acyclic-graph-care-pathway/directed-acyclic-graph-care-pathway.png
 social:
    cards: false
 quality_score: 70

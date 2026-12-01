@@ -4,10 +4,12 @@ description: "Given a patient graph partitioned across three shards, the learner
 status: validated
 validated_date: 2026-09-07
 quality_score: 100
-image: /sims/graph-sharding-partition-explorer/graph-sharding-partition-explorer.png
-og:image: /sims/graph-sharding-partition-explorer/graph-sharding-partition-explorer.png
+image: sims/graph-sharding-partition-explorer/graph-sharding-partition-explorer.png
+og:image: sims/graph-sharding-partition-explorer/graph-sharding-partition-explorer.png
 library: vis-network
 bloom_level: Analyze
+social:
+   cards: false
 ---
 
 # Graph Sharding Partition Explorer

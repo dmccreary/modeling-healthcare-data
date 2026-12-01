@@ -4,10 +4,12 @@ description: "Compute a quality measure's reported rate from four populations, a
 status: validated
 validated_date: 2026-09-08
 quality_score: 100
-image: /sims/clinical-quality-measure-population-funnel/clinical-quality-measure-population-funnel.png
-og:image: /sims/clinical-quality-measure-population-funnel/clinical-quality-measure-population-funnel.png
+image: sims/clinical-quality-measure-population-funnel/clinical-quality-measure-population-funnel.png
+og:image: sims/clinical-quality-measure-population-funnel/clinical-quality-measure-population-funnel.png
 library: Chart.js
 bloom_level: Apply
+social:
+   cards: false
 ---
 
 # Clinical Quality Measure Population Funnel

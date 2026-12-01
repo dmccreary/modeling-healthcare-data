@@ -1,9 +1,9 @@
 ---
 title: "Multidisciplinary Care Team Graph Model"
 description: "Interactive vis-network MicroSim for multidisciplinary care team graph model."
-image: /sims/multidisciplinary-care-team-graph-model/multidisciplinary-care-team-graph-model.png
-og:image: /sims/multidisciplinary-care-team-graph-model/multidisciplinary-care-team-graph-model.png
-twitter:image: /sims/multidisciplinary-care-team-graph-model/multidisciplinary-care-team-graph-model.png
+image: sims/multidisciplinary-care-team-graph-model/multidisciplinary-care-team-graph-model.png
+og:image: sims/multidisciplinary-care-team-graph-model/multidisciplinary-care-team-graph-model.png
+twitter:image: sims/multidisciplinary-care-team-graph-model/multidisciplinary-care-team-graph-model.png
 social:
    cards: false
 quality_score: 75

@@ -1,9 +1,9 @@
 ---
 title: "Medical Code System Classifier MicroSim"
 description: "Interactive p5.js MicroSim for medical code system classifier microsim."
-image: /sims/medical-code-classifier/medical-code-classifier.png
-og:image: /sims/medical-code-classifier/medical-code-classifier.png
-twitter:image: /sims/medical-code-classifier/medical-code-classifier.png
+image: sims/medical-code-classifier/medical-code-classifier.png
+og:image: sims/medical-code-classifier/medical-code-classifier.png
+twitter:image: sims/medical-code-classifier/medical-code-classifier.png
 social:
    cards: false
 quality_score: 70

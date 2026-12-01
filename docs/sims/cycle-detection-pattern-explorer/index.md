@@ -1,9 +1,9 @@
 ---
 title: "Cycle Detection and Pattern Explorer MicroSim"
 description: "Interactive vis-network MicroSim for cycle detection and pattern explorer microsim."
-image: /sims/cycle-detection-pattern-explorer/cycle-detection-pattern-explorer.png
-og:image: /sims/cycle-detection-pattern-explorer/cycle-detection-pattern-explorer.png
-twitter:image: /sims/cycle-detection-pattern-explorer/cycle-detection-pattern-explorer.png
+image: sims/cycle-detection-pattern-explorer/cycle-detection-pattern-explorer.png
+og:image: sims/cycle-detection-pattern-explorer/cycle-detection-pattern-explorer.png
+twitter:image: sims/cycle-detection-pattern-explorer/cycle-detection-pattern-explorer.png
 social:
    cards: false
 quality_score: 75

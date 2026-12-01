@@ -1,9 +1,9 @@
 ---
 title: "Healthcare Ecosystem Stakeholder Diagram"
 description: "Interactive p5.js MicroSim for healthcare ecosystem stakeholder diagram."
-image: /sims/healthcare-ecosystem-stakeholder-diagram/healthcare-ecosystem-stakeholder-diagram.png
-og:image: /sims/healthcare-ecosystem-stakeholder-diagram/healthcare-ecosystem-stakeholder-diagram.png
-twitter:image: /sims/healthcare-ecosystem-stakeholder-diagram/healthcare-ecosystem-stakeholder-diagram.png
+image: sims/healthcare-ecosystem-stakeholder-diagram/healthcare-ecosystem-stakeholder-diagram.png
+og:image: sims/healthcare-ecosystem-stakeholder-diagram/healthcare-ecosystem-stakeholder-diagram.png
+twitter:image: sims/healthcare-ecosystem-stakeholder-diagram/healthcare-ecosystem-stakeholder-diagram.png
 social:
    cards: false
 quality_score: 70

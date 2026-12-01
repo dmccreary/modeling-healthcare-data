@@ -1,9 +1,9 @@
 ---
 title: "HIPAA Compliance Workflow for Graph Database Operations"
 description: "Interactive Mermaid MicroSim for hipaa compliance workflow for graph database operations."
-image: /sims/hipaa-compliance-workflow-graph-database-operations/hipaa-compliance-workflow-graph-database-operations.png
-og:image: /sims/hipaa-compliance-workflow-graph-database-operations/hipaa-compliance-workflow-graph-database-operations.png
-twitter:image: /sims/hipaa-compliance-workflow-graph-database-operations/hipaa-compliance-workflow-graph-database-operations.png
+image: sims/hipaa-compliance-workflow-graph-database-operations/hipaa-compliance-workflow-graph-database-operations.png
+og:image: sims/hipaa-compliance-workflow-graph-database-operations/hipaa-compliance-workflow-graph-database-operations.png
+twitter:image: sims/hipaa-compliance-workflow-graph-database-operations/hipaa-compliance-workflow-graph-database-operations.png
 social:
    cards: false
 quality_score: 75

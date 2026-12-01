@@ -1,9 +1,9 @@
 ---
 title: "Healthcare Graph Pattern Examples"
 description: "Interactive p5.js MicroSim for healthcare graph pattern examples."
-image: /sims/healthcare-graph-pattern-examples/healthcare-graph-pattern-examples.png
-og:image: /sims/healthcare-graph-pattern-examples/healthcare-graph-pattern-examples.png
-twitter:image: /sims/healthcare-graph-pattern-examples/healthcare-graph-pattern-examples.png
+image: sims/healthcare-graph-pattern-examples/healthcare-graph-pattern-examples.png
+og:image: sims/healthcare-graph-pattern-examples/healthcare-graph-pattern-examples.png
+twitter:image: sims/healthcare-graph-pattern-examples/healthcare-graph-pattern-examples.png
 social:
    cards: false
 quality_score: 70

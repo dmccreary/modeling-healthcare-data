@@ -1,9 +1,9 @@
 ---
 title: "Medical Knowledge Graph Example"
 description: "Interactive vis-network MicroSim for medical knowledge graph example."
-image: /sims/medical-knowledge-graph/medical-knowledge-graph.png
-og:image: /sims/medical-knowledge-graph/medical-knowledge-graph.png
-twitter:image: /sims/medical-knowledge-graph/medical-knowledge-graph.png
+image: sims/medical-knowledge-graph/medical-knowledge-graph.png
+og:image: sims/medical-knowledge-graph/medical-knowledge-graph.png
+twitter:image: sims/medical-knowledge-graph/medical-knowledge-graph.png
 social:
    cards: false
 quality_score: 75

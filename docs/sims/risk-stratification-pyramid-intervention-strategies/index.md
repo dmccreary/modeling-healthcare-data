@@ -1,9 +1,9 @@
 ---
 title: "Risk Stratification Pyramid with Intervention Strategies"
 description: "Interactive p5.js MicroSim for risk stratification pyramid with intervention strategies."
-image: /sims/risk-stratification-pyramid-intervention-strategies/risk-stratification-pyramid-intervention-strategies.png
-og:image: /sims/risk-stratification-pyramid-intervention-strategies/risk-stratification-pyramid-intervention-strategies.png
-twitter:image: /sims/risk-stratification-pyramid-intervention-strategies/risk-stratification-pyramid-intervention-strategies.png
+image: sims/risk-stratification-pyramid-intervention-strategies/risk-stratification-pyramid-intervention-strategies.png
+og:image: sims/risk-stratification-pyramid-intervention-strategies/risk-stratification-pyramid-intervention-strategies.png
+twitter:image: sims/risk-stratification-pyramid-intervention-strategies/risk-stratification-pyramid-intervention-strategies.png
 social:
    cards: false
 quality_score: 70

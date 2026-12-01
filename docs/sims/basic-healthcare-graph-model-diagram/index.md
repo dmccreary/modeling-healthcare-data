@@ -1,9 +1,9 @@
 ---
 title: "Basic Healthcare Graph Model"
 description: "Interactive vis-network MicroSim for basic healthcare graph model."
-image: /sims/basic-healthcare-graph-model-diagram/basic-healthcare-graph-model-diagram.png
-og:image: /sims/basic-healthcare-graph-model-diagram/basic-healthcare-graph-model-diagram.png
-twitter:image: /sims/basic-healthcare-graph-model-diagram/basic-healthcare-graph-model-diagram.png
+image: sims/basic-healthcare-graph-model-diagram/basic-healthcare-graph-model-diagram.png
+og:image: sims/basic-healthcare-graph-model-diagram/basic-healthcare-graph-model-diagram.png
+twitter:image: sims/basic-healthcare-graph-model-diagram/basic-healthcare-graph-model-diagram.png
 social:
    cards: false
 quality_score: 75

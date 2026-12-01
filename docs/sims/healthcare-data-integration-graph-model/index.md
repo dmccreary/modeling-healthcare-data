@@ -1,9 +1,9 @@
 ---
 title: "Healthcare Data Integration Graph Model"
 description: "Interactive vis-network MicroSim for healthcare data integration graph model."
-image: /sims/healthcare-data-integration-graph-model/healthcare-data-integration-graph-model.png
-og:image: /sims/healthcare-data-integration-graph-model/healthcare-data-integration-graph-model.png
-twitter:image: /sims/healthcare-data-integration-graph-model/healthcare-data-integration-graph-model.png
+image: sims/healthcare-data-integration-graph-model/healthcare-data-integration-graph-model.png
+og:image: sims/healthcare-data-integration-graph-model/healthcare-data-integration-graph-model.png
+twitter:image: sims/healthcare-data-integration-graph-model/healthcare-data-integration-graph-model.png
 social:
    cards: false
 quality_score: 75

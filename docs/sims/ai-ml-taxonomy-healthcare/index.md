@@ -1,9 +1,9 @@
 ---
 title: "AI / ML / Deep Learning Taxonomy"
 description: "Interactive p5.js MicroSim for ai / ml / deep learning taxonomy."
-image: /sims/ai-ml-taxonomy-healthcare/ai-ml-taxonomy-healthcare.png
-og:image: /sims/ai-ml-taxonomy-healthcare/ai-ml-taxonomy-healthcare.png
-twitter:image: /sims/ai-ml-taxonomy-healthcare/ai-ml-taxonomy-healthcare.png
+image: sims/ai-ml-taxonomy-healthcare/ai-ml-taxonomy-healthcare.png
+og:image: sims/ai-ml-taxonomy-healthcare/ai-ml-taxonomy-healthcare.png
+twitter:image: sims/ai-ml-taxonomy-healthcare/ai-ml-taxonomy-healthcare.png
 social:
    cards: false
 quality_score: 75

@@ -1,9 +1,9 @@
 ---
 title: "Appointment Scheduling and No-Show Simulator MicroSim"
 description: "Interactive p5.js MicroSim for appointment scheduling and no-show simulator microsim."
-image: /sims/appointment-no-show-simulator/appointment-no-show-simulator.png
-og:image: /sims/appointment-no-show-simulator/appointment-no-show-simulator.png
-twitter:image: /sims/appointment-no-show-simulator/appointment-no-show-simulator.png
+image: sims/appointment-no-show-simulator/appointment-no-show-simulator.png
+og:image: sims/appointment-no-show-simulator/appointment-no-show-simulator.png
+twitter:image: sims/appointment-no-show-simulator/appointment-no-show-simulator.png
 social:
    cards: false
 quality_score: 70

@@ -1,9 +1,9 @@
 ---
 title: "Cost-Sharing Calculation Interactive MicroSim"
 description: "Interactive p5.js MicroSim for cost-sharing calculation interactive microsim."
-image: /sims/cost-sharing-calculation-microsim/cost-sharing-calculation-microsim.png
-og:image: /sims/cost-sharing-calculation-microsim/cost-sharing-calculation-microsim.png
-twitter:image: /sims/cost-sharing-calculation-microsim/cost-sharing-calculation-microsim.png
+image: sims/cost-sharing-calculation-microsim/cost-sharing-calculation-microsim.png
+og:image: sims/cost-sharing-calculation-microsim/cost-sharing-calculation-microsim.png
+twitter:image: sims/cost-sharing-calculation-microsim/cost-sharing-calculation-microsim.png
 social:
    cards: false
 quality_score: 70

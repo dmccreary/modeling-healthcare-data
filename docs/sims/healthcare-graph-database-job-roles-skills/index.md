@@ -1,9 +1,9 @@
 ---
 title: "Healthcare Graph Database Job Roles and Skills Map"
 description: "Interactive vis-network MicroSim for healthcare graph database job roles and skills map."
-image: /sims/healthcare-graph-database-job-roles-skills/healthcare-graph-database-job-roles-skills.png
-og:image: /sims/healthcare-graph-database-job-roles-skills/healthcare-graph-database-job-roles-skills.png
-twitter:image: /sims/healthcare-graph-database-job-roles-skills/healthcare-graph-database-job-roles-skills.png
+image: sims/healthcare-graph-database-job-roles-skills/healthcare-graph-database-job-roles-skills.png
+og:image: sims/healthcare-graph-database-job-roles-skills/healthcare-graph-database-job-roles-skills.png
+twitter:image: sims/healthcare-graph-database-job-roles-skills/healthcare-graph-database-job-roles-skills.png
 social:
    cards: false
 quality_score: 75

@@ -1,9 +1,9 @@
 ---
 title: "Value-Based Payment Shared-Savings MicroSim"
 description: "Interactive p5.js MicroSim for value-based payment shared-savings microsim."
-image: /sims/value-based-payment-shared-savings/value-based-payment-shared-savings.png
-og:image: /sims/value-based-payment-shared-savings/value-based-payment-shared-savings.png
-twitter:image: /sims/value-based-payment-shared-savings/value-based-payment-shared-savings.png
+image: sims/value-based-payment-shared-savings/value-based-payment-shared-savings.png
+og:image: sims/value-based-payment-shared-savings/value-based-payment-shared-savings.png
+twitter:image: sims/value-based-payment-shared-savings/value-based-payment-shared-savings.png
 social:
    cards: false
 quality_score: 70

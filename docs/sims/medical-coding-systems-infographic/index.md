@@ -1,9 +1,9 @@
 ---
 title: "Medical Coding Systems Interactive Infographic"
 description: "Interactive p5.js MicroSim for medical coding systems interactive infographic."
-image: /sims/medical-coding-systems-infographic/medical-coding-systems-infographic.png
-og:image: /sims/medical-coding-systems-infographic/medical-coding-systems-infographic.png
-twitter:image: /sims/medical-coding-systems-infographic/medical-coding-systems-infographic.png
+image: sims/medical-coding-systems-infographic/medical-coding-systems-infographic.png
+og:image: sims/medical-coding-systems-infographic/medical-coding-systems-infographic.png
+twitter:image: sims/medical-coding-systems-infographic/medical-coding-systems-infographic.png
 social:
    cards: false
 quality_score: 70

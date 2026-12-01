@@ -1,9 +1,9 @@
 ---
 title: "Clinical Protocol Workflow: Chest Pain Evaluation in Emergency Department"
 description: "Interactive Mermaid MicroSim for clinical protocol workflow: chest pain evaluation in emergency department."
-image: /sims/clinical-protocol-workflow-chest-pain-evaluation/clinical-protocol-workflow-chest-pain-evaluation.png
-og:image: /sims/clinical-protocol-workflow-chest-pain-evaluation/clinical-protocol-workflow-chest-pain-evaluation.png
-twitter:image: /sims/clinical-protocol-workflow-chest-pain-evaluation/clinical-protocol-workflow-chest-pain-evaluation.png
+image: sims/clinical-protocol-workflow-chest-pain-evaluation/clinical-protocol-workflow-chest-pain-evaluation.png
+og:image: sims/clinical-protocol-workflow-chest-pain-evaluation/clinical-protocol-workflow-chest-pain-evaluation.png
+twitter:image: sims/clinical-protocol-workflow-chest-pain-evaluation/clinical-protocol-workflow-chest-pain-evaluation.png
 social:
    cards: false
 quality_score: 75

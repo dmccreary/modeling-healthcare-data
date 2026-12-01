@@ -1,9 +1,9 @@
 ---
 title: "Patient Clinical Context Subgraph Visualization"
 description: "Interactive vis-network MicroSim for patient clinical context subgraph visualization."
-image: /sims/patient-clinical-context-subgraph-visualization/patient-clinical-context-subgraph-visualization.png
-og:image: /sims/patient-clinical-context-subgraph-visualization/patient-clinical-context-subgraph-visualization.png
-twitter:image: /sims/patient-clinical-context-subgraph-visualization/patient-clinical-context-subgraph-visualization.png
+image: sims/patient-clinical-context-subgraph-visualization/patient-clinical-context-subgraph-visualization.png
+og:image: sims/patient-clinical-context-subgraph-visualization/patient-clinical-context-subgraph-visualization.png
+twitter:image: sims/patient-clinical-context-subgraph-visualization/patient-clinical-context-subgraph-visualization.png
 social:
    cards: false
 quality_score: 75

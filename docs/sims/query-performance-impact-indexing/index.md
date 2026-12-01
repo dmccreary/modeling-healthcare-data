@@ -1,9 +1,9 @@
 ---
 title: "Query Performance Impact of Indexing"
 description: "Interactive Chart.js MicroSim for query performance impact of indexing."
-image: /sims/query-performance-impact-indexing/query-performance-impact-indexing.png
-og:image: /sims/query-performance-impact-indexing/query-performance-impact-indexing.png
-twitter:image: /sims/query-performance-impact-indexing/query-performance-impact-indexing.png
+image: sims/query-performance-impact-indexing/query-performance-impact-indexing.png
+og:image: sims/query-performance-impact-indexing/query-performance-impact-indexing.png
+twitter:image: sims/query-performance-impact-indexing/query-performance-impact-indexing.png
 social:
    cards: false
 quality_score: 75

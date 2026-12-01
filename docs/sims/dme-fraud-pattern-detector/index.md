@@ -1,9 +1,9 @@
 ---
 title: "DME Fraud Pattern Detector MicroSim"
 description: "Interactive vis-network MicroSim for dme fraud pattern detector microsim."
-image: /sims/dme-fraud-pattern-detector/dme-fraud-pattern-detector.png
-og:image: /sims/dme-fraud-pattern-detector/dme-fraud-pattern-detector.png
-twitter:image: /sims/dme-fraud-pattern-detector/dme-fraud-pattern-detector.png
+image: sims/dme-fraud-pattern-detector/dme-fraud-pattern-detector.png
+og:image: sims/dme-fraud-pattern-detector/dme-fraud-pattern-detector.png
+twitter:image: sims/dme-fraud-pattern-detector/dme-fraud-pattern-detector.png
 social:
    cards: false
 quality_score: 75

@@ -1,9 +1,9 @@
 ---
 title: "Data Quality Impact Analysis MicroSim"
 description: "Interactive p5.js MicroSim for data quality impact analysis microsim."
-image: /sims/data-quality-impact-analysis-microsim/data-quality-impact-analysis-microsim.png
-og:image: /sims/data-quality-impact-analysis-microsim/data-quality-impact-analysis-microsim.png
-twitter:image: /sims/data-quality-impact-analysis-microsim/data-quality-impact-analysis-microsim.png
+image: sims/data-quality-impact-analysis-microsim/data-quality-impact-analysis-microsim.png
+og:image: sims/data-quality-impact-analysis-microsim/data-quality-impact-analysis-microsim.png
+twitter:image: sims/data-quality-impact-analysis-microsim/data-quality-impact-analysis-microsim.png
 social:
    cards: false
 quality_score: 70

@@ -1,9 +1,9 @@
 ---
 title: "Centrality Measures Comparison MicroSim"
 description: "Interactive vis-network MicroSim for centrality measures comparison microsim."
-image: /sims/centrality-measures-comparison/centrality-measures-comparison.png
-og:image: /sims/centrality-measures-comparison/centrality-measures-comparison.png
-twitter:image: /sims/centrality-measures-comparison/centrality-measures-comparison.png
+image: sims/centrality-measures-comparison/centrality-measures-comparison.png
+og:image: sims/centrality-measures-comparison/centrality-measures-comparison.png
+twitter:image: sims/centrality-measures-comparison/centrality-measures-comparison.png
 social:
    cards: false
 quality_score: 75

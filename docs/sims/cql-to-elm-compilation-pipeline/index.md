@@ -4,10 +4,12 @@ description: "Read one define statement as authored CQL and as compiled ELM, the
 status: validated
 validated_date: 2026-09-08
 quality_score: 100
-image: /sims/cql-to-elm-compilation-pipeline/cql-to-elm-compilation-pipeline.png
-og:image: /sims/cql-to-elm-compilation-pipeline/cql-to-elm-compilation-pipeline.png
+image: sims/cql-to-elm-compilation-pipeline/cql-to-elm-compilation-pipeline.png
+og:image: sims/cql-to-elm-compilation-pipeline/cql-to-elm-compilation-pipeline.png
 library: Mermaid
 bloom_level: Understand
+social:
+   cards: false
 ---
 
 # CQL-to-ELM Compilation Pipeline

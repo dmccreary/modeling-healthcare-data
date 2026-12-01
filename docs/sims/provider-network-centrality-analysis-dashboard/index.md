@@ -1,9 +1,9 @@
 ---
 title: "Provider Network Centrality Analysis Dashboard"
 description: "Interactive Chart.js MicroSim for provider network centrality analysis dashboard."
-image: /sims/provider-network-centrality-analysis-dashboard/provider-network-centrality-analysis-dashboard.png
-og:image: /sims/provider-network-centrality-analysis-dashboard/provider-network-centrality-analysis-dashboard.png
-twitter:image: /sims/provider-network-centrality-analysis-dashboard/provider-network-centrality-analysis-dashboard.png
+image: sims/provider-network-centrality-analysis-dashboard/provider-network-centrality-analysis-dashboard.png
+og:image: sims/provider-network-centrality-analysis-dashboard/provider-network-centrality-analysis-dashboard.png
+twitter:image: sims/provider-network-centrality-analysis-dashboard/provider-network-centrality-analysis-dashboard.png
 social:
    cards: false
 quality_score: 75

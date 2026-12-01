@@ -1,9 +1,9 @@
 ---
 title: "Query Performance: RDBMS vs Graph"
 description: "Interactive Chart.js MicroSim for query performance: rdbms vs graph."
-image: /sims/query-performance-comparison-chart-rdbms-graph/query-performance-comparison-chart-rdbms-graph.png
-og:image: /sims/query-performance-comparison-chart-rdbms-graph/query-performance-comparison-chart-rdbms-graph.png
-twitter:image: /sims/query-performance-comparison-chart-rdbms-graph/query-performance-comparison-chart-rdbms-graph.png
+image: sims/query-performance-comparison-chart-rdbms-graph/query-performance-comparison-chart-rdbms-graph.png
+og:image: sims/query-performance-comparison-chart-rdbms-graph/query-performance-comparison-chart-rdbms-graph.png
+twitter:image: sims/query-performance-comparison-chart-rdbms-graph/query-performance-comparison-chart-rdbms-graph.png
 social:
    cards: false
 quality_score: 75

@@ -4,10 +4,12 @@ description: "Render a FHIR Bundle as a node-and-edge graph and match every draw
 status: validated
 validated_date: 2026-09-08
 quality_score: 100
-image: /sims/fhir-resource-bundle-explorer/fhir-resource-bundle-explorer.png
-og:image: /sims/fhir-resource-bundle-explorer/fhir-resource-bundle-explorer.png
+image: sims/fhir-resource-bundle-explorer/fhir-resource-bundle-explorer.png
+og:image: sims/fhir-resource-bundle-explorer/fhir-resource-bundle-explorer.png
 library: vis-network
 bloom_level: Analyze
+social:
+   cards: false
 ---
 
 # FHIR Resource Bundle Explorer

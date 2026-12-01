@@ -4,10 +4,12 @@ description: "Trace a warfarin drug-interaction alert and a diabetes care-gap al
 status: validated
 validated_date: 2026-09-08
 quality_score: 100
-image: /sims/cds-hooks-request-response-cycle/cds-hooks-request-response-cycle.png
-og:image: /sims/cds-hooks-request-response-cycle/cds-hooks-request-response-cycle.png
+image: sims/cds-hooks-request-response-cycle/cds-hooks-request-response-cycle.png
+og:image: sims/cds-hooks-request-response-cycle/cds-hooks-request-response-cycle.png
 library: Mermaid
 bloom_level: Analyze
+social:
+   cards: false
 ---
 
 # CDS Hooks Request-Response Cycle

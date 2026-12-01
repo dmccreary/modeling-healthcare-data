@@ -1,9 +1,9 @@
 ---
 title: "Behavioral Health Fraud Network Interactive MicroSim"
 description: "Interactive p5.js MicroSim for behavioral health fraud network interactive microsim."
-image: /sims/behavioral-health-fraud-network-microsim/behavioral-health-fraud-network-microsim.png
-og:image: /sims/behavioral-health-fraud-network-microsim/behavioral-health-fraud-network-microsim.png
-twitter:image: /sims/behavioral-health-fraud-network-microsim/behavioral-health-fraud-network-microsim.png
+image: sims/behavioral-health-fraud-network-microsim/behavioral-health-fraud-network-microsim.png
+og:image: sims/behavioral-health-fraud-network-microsim/behavioral-health-fraud-network-microsim.png
+twitter:image: sims/behavioral-health-fraud-network-microsim/behavioral-health-fraud-network-microsim.png
 social:
    cards: false
 quality_score: 70

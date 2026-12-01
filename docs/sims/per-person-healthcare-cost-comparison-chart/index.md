@@ -1,9 +1,9 @@
 ---
 title: "Per-Person Healthcare Cost Comparison Chart"
 description: "Interactive Chart.js MicroSim for per-person healthcare cost comparison chart."
-image: /sims/per-person-healthcare-cost-comparison-chart/per-person-healthcare-cost-comparison-chart.png
-og:image: /sims/per-person-healthcare-cost-comparison-chart/per-person-healthcare-cost-comparison-chart.png
-twitter:image: /sims/per-person-healthcare-cost-comparison-chart/per-person-healthcare-cost-comparison-chart.png
+image: sims/per-person-healthcare-cost-comparison-chart/per-person-healthcare-cost-comparison-chart.png
+og:image: sims/per-person-healthcare-cost-comparison-chart/per-person-healthcare-cost-comparison-chart.png
+twitter:image: sims/per-person-healthcare-cost-comparison-chart/per-person-healthcare-cost-comparison-chart.png
 social:
    cards: false
 quality_score: 75

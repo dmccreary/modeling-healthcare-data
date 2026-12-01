@@ -1,9 +1,9 @@
 ---
 title: "Healthcare Revenue Cycle Workflow with Graph Analytics"
 description: "Interactive Mermaid MicroSim for healthcare revenue cycle workflow with graph analytics."
-image: /sims/healthcare-revenue-cycle-workflow-graph-analytics/healthcare-revenue-cycle-workflow-graph-analytics.png
-og:image: /sims/healthcare-revenue-cycle-workflow-graph-analytics/healthcare-revenue-cycle-workflow-graph-analytics.png
-twitter:image: /sims/healthcare-revenue-cycle-workflow-graph-analytics/healthcare-revenue-cycle-workflow-graph-analytics.png
+image: sims/healthcare-revenue-cycle-workflow-graph-analytics/healthcare-revenue-cycle-workflow-graph-analytics.png
+og:image: sims/healthcare-revenue-cycle-workflow-graph-analytics/healthcare-revenue-cycle-workflow-graph-analytics.png
+twitter:image: sims/healthcare-revenue-cycle-workflow-graph-analytics/healthcare-revenue-cycle-workflow-graph-analytics.png
 social:
    cards: false
 quality_score: 75

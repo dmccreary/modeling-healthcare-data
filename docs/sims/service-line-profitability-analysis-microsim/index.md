@@ -1,9 +1,9 @@
 ---
 title: "Service Line Profitability Analysis Interactive MicroSim"
 description: "Interactive p5.js MicroSim for service line profitability analysis interactive microsim."
-image: /sims/service-line-profitability-analysis-microsim/service-line-profitability-analysis-microsim.png
-og:image: /sims/service-line-profitability-analysis-microsim/service-line-profitability-analysis-microsim.png
-twitter:image: /sims/service-line-profitability-analysis-microsim/service-line-profitability-analysis-microsim.png
+image: sims/service-line-profitability-analysis-microsim/service-line-profitability-analysis-microsim.png
+og:image: sims/service-line-profitability-analysis-microsim/service-line-profitability-analysis-microsim.png
+twitter:image: sims/service-line-profitability-analysis-microsim/service-line-profitability-analysis-microsim.png
 social:
    cards: false
 quality_score: 70

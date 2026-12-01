@@ -1,9 +1,9 @@
 ---
 title: "Vector Embedding Similarity Visualization MicroSim"
 description: "Interactive p5.js MicroSim for vector embedding similarity visualization microsim."
-image: /sims/vector-embedding-similarity-visualization-microsim/vector-embedding-similarity-visualization-microsim.png
-og:image: /sims/vector-embedding-similarity-visualization-microsim/vector-embedding-similarity-visualization-microsim.png
-twitter:image: /sims/vector-embedding-similarity-visualization-microsim/vector-embedding-similarity-visualization-microsim.png
+image: sims/vector-embedding-similarity-visualization-microsim/vector-embedding-similarity-visualization-microsim.png
+og:image: sims/vector-embedding-similarity-visualization-microsim/vector-embedding-similarity-visualization-microsim.png
+twitter:image: sims/vector-embedding-similarity-visualization-microsim/vector-embedding-similarity-visualization-microsim.png
 social:
    cards: false
 quality_score: 70

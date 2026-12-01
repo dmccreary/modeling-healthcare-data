@@ -4,10 +4,12 @@ description: "Trace one encounter from emergency department triage to discharge,
 status: validated
 validated_date: 2026-09-08
 quality_score: 100
-image: /sims/care-setting-acuity-flow-diagram/care-setting-acuity-flow-diagram.png
-og:image: /sims/care-setting-acuity-flow-diagram/care-setting-acuity-flow-diagram.png
+image: sims/care-setting-acuity-flow-diagram/care-setting-acuity-flow-diagram.png
+og:image: sims/care-setting-acuity-flow-diagram/care-setting-acuity-flow-diagram.png
 library: vis-network
 bloom_level: Analyze
+social:
+   cards: false
 ---
 
 # Care Setting Acuity Flow Diagram

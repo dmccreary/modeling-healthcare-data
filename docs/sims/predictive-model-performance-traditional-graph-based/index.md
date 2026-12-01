@@ -1,9 +1,9 @@
 ---
 title: "Predictive Model Performance: Traditional vs Graph-Based"
 description: "Interactive Chart.js MicroSim for predictive model performance: traditional vs graph-based."
-image: /sims/predictive-model-performance-traditional-graph-based/predictive-model-performance-traditional-graph-based.png
-og:image: /sims/predictive-model-performance-traditional-graph-based/predictive-model-performance-traditional-graph-based.png
-twitter:image: /sims/predictive-model-performance-traditional-graph-based/predictive-model-performance-traditional-graph-based.png
+image: sims/predictive-model-performance-traditional-graph-based/predictive-model-performance-traditional-graph-based.png
+og:image: sims/predictive-model-performance-traditional-graph-based/predictive-model-performance-traditional-graph-based.png
+twitter:image: sims/predictive-model-performance-traditional-graph-based/predictive-model-performance-traditional-graph-based.png
 social:
    cards: false
 quality_score: 75

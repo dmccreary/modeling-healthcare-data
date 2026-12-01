@@ -1,9 +1,9 @@
 ---
 title: "Data Quality Dashboard Chart"
 description: "Interactive Chart.js MicroSim for data quality dashboard chart."
-image: /sims/data-quality-dashboard-chart/data-quality-dashboard-chart.png
-og:image: /sims/data-quality-dashboard-chart/data-quality-dashboard-chart.png
-twitter:image: /sims/data-quality-dashboard-chart/data-quality-dashboard-chart.png
+image: sims/data-quality-dashboard-chart/data-quality-dashboard-chart.png
+og:image: sims/data-quality-dashboard-chart/data-quality-dashboard-chart.png
+twitter:image: sims/data-quality-dashboard-chart/data-quality-dashboard-chart.png
 social:
    cards: false
 quality_score: 75

@@ -6,6 +6,16 @@ site_url: 'https://dmccreary.github.io/modeling-healthcare-data/'
 repo_url: 'https://github.com/dmccreary/modeling-healthcare-data'
 edit_uri: 'blob/main/docs'
 
+hooks:
+  - hooks/mkdocs_serve_warning.py
+
+exclude_docs: |
+  **/*image-prompt*.md
+  **/*cover-prompt*.md
+  **/TODO.md
+  **/TODO.txt
+  learning-graph/chapter-metrics.md
+
 nav:
   - Home: index.md
   - About: about.md
@@ -138,6 +148,9 @@ nav:
     - List of Appendices: appendices/index.md
     - Case Studies: appendices/case-studies.md
     - Toward Value-Based Care in the US: appendices/toward-vbc/index.md
+  - Additional Content:
+    - FHIR Four-Level Knowledge Representation Model: additional-content/fhir-four-level-model.md
+    - Neo4j Knowledge Builder: additional-content/neo-4j-knowledge-builder.md
   - Learning Graph:
     - Introduction: learning-graph/index.md
     - Course Description Assessment: learning-graph/course-description-assessment.md
@@ -286,7 +299,6 @@ nav:
     - Yin-Yang LLM vs Knowledge Graph: sims/yin-yang-llm-kg/index.md
   
   - Sample Prompts:
-    - Introduction: prompts/index.md
     - Icon: prompts/icon.md
     - Step 1 - Analyze Course Description: prompts/01-run-course-description-analyzer.md
     - Step 2 - Learning Graph: prompts/02-learning-graph-generator.md
@@ -324,6 +336,8 @@ nav:
 
 theme:
   name: material
+  variant: classic
+  custom_dir: overrides
   extra_css:
     - styles/custom.css
   logo: img/mascot/welcome.png

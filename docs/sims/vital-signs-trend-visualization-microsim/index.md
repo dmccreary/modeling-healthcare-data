@@ -1,9 +1,9 @@
 ---
 title: "Vital Signs Trend Visualization MicroSim"
 description: "Interactive p5.js MicroSim for vital signs trend visualization microsim."
-image: /sims/vital-signs-trend-visualization-microsim/vital-signs-trend-visualization-microsim.png
-og:image: /sims/vital-signs-trend-visualization-microsim/vital-signs-trend-visualization-microsim.png
-twitter:image: /sims/vital-signs-trend-visualization-microsim/vital-signs-trend-visualization-microsim.png
+image: sims/vital-signs-trend-visualization-microsim/vital-signs-trend-visualization-microsim.png
+og:image: sims/vital-signs-trend-visualization-microsim/vital-signs-trend-visualization-microsim.png
+twitter:image: sims/vital-signs-trend-visualization-microsim/vital-signs-trend-visualization-microsim.png
 social:
    cards: false
 quality_score: 70

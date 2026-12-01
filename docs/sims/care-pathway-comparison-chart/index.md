@@ -1,9 +1,9 @@
 ---
 title: "Care Pathway Comparison Chart"
 description: "Interactive Chart.js MicroSim for care pathway comparison chart."
-image: /sims/care-pathway-comparison-chart/care-pathway-comparison-chart.png
-og:image: /sims/care-pathway-comparison-chart/care-pathway-comparison-chart.png
-twitter:image: /sims/care-pathway-comparison-chart/care-pathway-comparison-chart.png
+image: sims/care-pathway-comparison-chart/care-pathway-comparison-chart.png
+og:image: sims/care-pathway-comparison-chart/care-pathway-comparison-chart.png
+twitter:image: sims/care-pathway-comparison-chart/care-pathway-comparison-chart.png
 social:
    cards: false
 quality_score: 75

@@ -1,9 +1,9 @@
 ---
 title: "Charge Master and Billing Code Graph Model"
 description: "Interactive vis-network MicroSim for charge master and billing code graph model."
-image: /sims/charge-master-billing-code-graph-model/charge-master-billing-code-graph-model.png
-og:image: /sims/charge-master-billing-code-graph-model/charge-master-billing-code-graph-model.png
-twitter:image: /sims/charge-master-billing-code-graph-model/charge-master-billing-code-graph-model.png
+image: sims/charge-master-billing-code-graph-model/charge-master-billing-code-graph-model.png
+og:image: sims/charge-master-billing-code-graph-model/charge-master-billing-code-graph-model.png
+twitter:image: sims/charge-master-billing-code-graph-model/charge-master-billing-code-graph-model.png
 social:
    cards: false
 quality_score: 75

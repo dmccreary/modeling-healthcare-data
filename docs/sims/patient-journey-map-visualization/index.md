@@ -1,9 +1,9 @@
 ---
 title: "Patient Journey Map Interactive Visualization"
 description: "Interactive p5.js MicroSim for patient journey map interactive visualization."
-image: /sims/patient-journey-map-visualization/patient-journey-map-visualization.png
-og:image: /sims/patient-journey-map-visualization/patient-journey-map-visualization.png
-twitter:image: /sims/patient-journey-map-visualization/patient-journey-map-visualization.png
+image: sims/patient-journey-map-visualization/patient-journey-map-visualization.png
+og:image: sims/patient-journey-map-visualization/patient-journey-map-visualization.png
+twitter:image: sims/patient-journey-map-visualization/patient-journey-map-visualization.png
 social:
    cards: false
 quality_score: 70

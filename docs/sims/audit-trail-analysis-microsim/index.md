@@ -1,9 +1,9 @@
 ---
 title: "Audit Trail Analysis MicroSim"
 description: "Interactive p5.js MicroSim for audit trail analysis microsim."
-image: /sims/audit-trail-analysis-microsim/audit-trail-analysis-microsim.png
-og:image: /sims/audit-trail-analysis-microsim/audit-trail-analysis-microsim.png
-twitter:image: /sims/audit-trail-analysis-microsim/audit-trail-analysis-microsim.png
+image: sims/audit-trail-analysis-microsim/audit-trail-analysis-microsim.png
+og:image: sims/audit-trail-analysis-microsim/audit-trail-analysis-microsim.png
+twitter:image: sims/audit-trail-analysis-microsim/audit-trail-analysis-microsim.png
 social:
    cards: false
 quality_score: 70

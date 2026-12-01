@@ -1,9 +1,9 @@
 ---
 title: "Node Embedding Explorer MicroSim"
 description: "Interactive p5.js MicroSim for node embedding explorer microsim."
-image: /sims/node-embedding-explorer/node-embedding-explorer.png
-og:image: /sims/node-embedding-explorer/node-embedding-explorer.png
-twitter:image: /sims/node-embedding-explorer/node-embedding-explorer.png
+image: sims/node-embedding-explorer/node-embedding-explorer.png
+og:image: sims/node-embedding-explorer/node-embedding-explorer.png
+twitter:image: sims/node-embedding-explorer/node-embedding-explorer.png
 social:
    cards: false
 quality_score: 70

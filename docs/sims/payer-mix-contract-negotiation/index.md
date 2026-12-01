@@ -1,9 +1,9 @@
 ---
 title: "Payer Mix and Contract Negotiation MicroSim"
 description: "Interactive Chart.js MicroSim for payer mix and contract negotiation microsim."
-image: /sims/payer-mix-contract-negotiation/payer-mix-contract-negotiation.png
-og:image: /sims/payer-mix-contract-negotiation/payer-mix-contract-negotiation.png
-twitter:image: /sims/payer-mix-contract-negotiation/payer-mix-contract-negotiation.png
+image: sims/payer-mix-contract-negotiation/payer-mix-contract-negotiation.png
+og:image: sims/payer-mix-contract-negotiation/payer-mix-contract-negotiation.png
+twitter:image: sims/payer-mix-contract-negotiation/payer-mix-contract-negotiation.png
 social:
    cards: false
 quality_score: 75

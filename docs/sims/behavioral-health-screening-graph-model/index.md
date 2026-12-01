@@ -4,11 +4,13 @@ description: "Compare scored behavioral-health screening paths with structurally
 status: validated
 validated_date: 2026-09-07
 quality_score: 100
-image: /sims/behavioral-health-screening-graph-model/behavioral-health-screening-graph-model.png
-og:image: /sims/behavioral-health-screening-graph-model/behavioral-health-screening-graph-model.png
-twitter:image: /sims/behavioral-health-screening-graph-model/behavioral-health-screening-graph-model.png
+image: sims/behavioral-health-screening-graph-model/behavioral-health-screening-graph-model.png
+og:image: sims/behavioral-health-screening-graph-model/behavioral-health-screening-graph-model.png
+twitter:image: sims/behavioral-health-screening-graph-model/behavioral-health-screening-graph-model.png
 library: vis-network
 bloom_level: Analyze
+social:
+   cards: false
 ---
 
 # Behavioral Health Screening Graph Model

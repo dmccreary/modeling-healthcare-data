@@ -1,9 +1,9 @@
 ---
 title: "Presentation Effectiveness Rubric"
 description: "Interactive p5.js MicroSim for presentation effectiveness rubric."
-image: /sims/presentation-effectiveness-rubric/presentation-effectiveness-rubric.png
-og:image: /sims/presentation-effectiveness-rubric/presentation-effectiveness-rubric.png
-twitter:image: /sims/presentation-effectiveness-rubric/presentation-effectiveness-rubric.png
+image: sims/presentation-effectiveness-rubric/presentation-effectiveness-rubric.png
+og:image: sims/presentation-effectiveness-rubric/presentation-effectiveness-rubric.png
+twitter:image: sims/presentation-effectiveness-rubric/presentation-effectiveness-rubric.png
 social:
    cards: false
 quality_score: 70

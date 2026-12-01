@@ -1,9 +1,9 @@
 ---
 title: "Explainable AI Recommendation Workflow"
 description: "Interactive Mermaid MicroSim for explainable ai recommendation workflow."
-image: /sims/explainable-ai-recommendation-workflow/explainable-ai-recommendation-workflow.png
-og:image: /sims/explainable-ai-recommendation-workflow/explainable-ai-recommendation-workflow.png
-twitter:image: /sims/explainable-ai-recommendation-workflow/explainable-ai-recommendation-workflow.png
+image: sims/explainable-ai-recommendation-workflow/explainable-ai-recommendation-workflow.png
+og:image: sims/explainable-ai-recommendation-workflow/explainable-ai-recommendation-workflow.png
+twitter:image: sims/explainable-ai-recommendation-workflow/explainable-ai-recommendation-workflow.png
 social:
    cards: false
 quality_score: 75

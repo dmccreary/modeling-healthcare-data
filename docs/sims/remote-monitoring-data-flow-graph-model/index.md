@@ -4,11 +4,13 @@ description: "Step through concrete device readings, an illustrative alert rule,
 status: validated
 validated_date: 2026-09-07
 quality_score: 100
-image: /sims/remote-monitoring-data-flow-graph-model/remote-monitoring-data-flow-graph-model.png
-og:image: /sims/remote-monitoring-data-flow-graph-model/remote-monitoring-data-flow-graph-model.png
-twitter:image: /sims/remote-monitoring-data-flow-graph-model/remote-monitoring-data-flow-graph-model.png
+image: sims/remote-monitoring-data-flow-graph-model/remote-monitoring-data-flow-graph-model.png
+og:image: sims/remote-monitoring-data-flow-graph-model/remote-monitoring-data-flow-graph-model.png
+twitter:image: sims/remote-monitoring-data-flow-graph-model/remote-monitoring-data-flow-graph-model.png
 library: vis-network
 bloom_level: Understand
+social:
+   cards: false
 ---
 
 # Remote Monitoring Data Flow Graph Model

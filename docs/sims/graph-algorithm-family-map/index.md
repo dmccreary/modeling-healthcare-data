@@ -4,10 +4,12 @@ description: "Classify a graph algorithm by the type of question it answers (dis
 status: validated
 validated_date: 2026-09-07
 quality_score: 100
-image: /sims/graph-algorithm-family-map/graph-algorithm-family-map.png
-og:image: /sims/graph-algorithm-family-map/graph-algorithm-family-map.png
+image: sims/graph-algorithm-family-map/graph-algorithm-family-map.png
+og:image: sims/graph-algorithm-family-map/graph-algorithm-family-map.png
 library: Mermaid
 bloom_level: Understand
+social:
+   cards: false
 ---
 
 # Graph Algorithm Family Map

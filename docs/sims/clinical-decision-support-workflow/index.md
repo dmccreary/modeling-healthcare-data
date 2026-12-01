@@ -1,9 +1,9 @@
 ---
 title: "Clinical Decision Support Workflow"
 description: "Interactive Mermaid MicroSim for clinical decision support workflow."
-image: /sims/clinical-decision-support-workflow/clinical-decision-support-workflow.png
-og:image: /sims/clinical-decision-support-workflow/clinical-decision-support-workflow.png
-twitter:image: /sims/clinical-decision-support-workflow/clinical-decision-support-workflow.png
+image: sims/clinical-decision-support-workflow/clinical-decision-support-workflow.png
+og:image: sims/clinical-decision-support-workflow/clinical-decision-support-workflow.png
+twitter:image: sims/clinical-decision-support-workflow/clinical-decision-support-workflow.png
 social:
    cards: false
 quality_score: 75

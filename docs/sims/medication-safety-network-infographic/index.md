@@ -1,9 +1,9 @@
 ---
 title: "Medication Safety Network Interactive Infographic"
 description: "Interactive p5.js MicroSim for medication safety network interactive infographic."
-image: /sims/medication-safety-network-infographic/medication-safety-network-infographic.png
-og:image: /sims/medication-safety-network-infographic/medication-safety-network-infographic.png
-twitter:image: /sims/medication-safety-network-infographic/medication-safety-network-infographic.png
+image: sims/medication-safety-network-infographic/medication-safety-network-infographic.png
+og:image: sims/medication-safety-network-infographic/medication-safety-network-infographic.png
+twitter:image: sims/medication-safety-network-infographic/medication-safety-network-infographic.png
 social:
    cards: false
 quality_score: 70

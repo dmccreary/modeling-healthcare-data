@@ -1,9 +1,9 @@
 ---
 title: "Healthcare Delivery Network Graph Model"
 description: "Interactive vis-network MicroSim for healthcare delivery network graph model."
-image: /sims/healthcare-delivery-network-graph-model/healthcare-delivery-network-graph-model.png
-og:image: /sims/healthcare-delivery-network-graph-model/healthcare-delivery-network-graph-model.png
-twitter:image: /sims/healthcare-delivery-network-graph-model/healthcare-delivery-network-graph-model.png
+image: sims/healthcare-delivery-network-graph-model/healthcare-delivery-network-graph-model.png
+og:image: sims/healthcare-delivery-network-graph-model/healthcare-delivery-network-graph-model.png
+twitter:image: sims/healthcare-delivery-network-graph-model/healthcare-delivery-network-graph-model.png
 social:
    cards: false
 quality_score: 75

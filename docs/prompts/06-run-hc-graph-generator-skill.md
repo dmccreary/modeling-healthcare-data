@@ -122,7 +122,7 @@ Color scheme:
 ⏺ Write(docs/sims/healthcare-graph-fundamentals/index.md)
   ⎿  Wrote 94 lines to docs/sims/healthcare-graph-fundamentals/index.md                                                                                    
      # Healthcare Graph Fundamentals
-     [View Healthcare Graph Fundamentals Fullscreen](main.html){ .md-button .md-button--primary }
+     [View Healthcare Graph Fundamentals Fullscreen](../sims/healthcare-graph-fundamentals/main.html){ .md-button .md-button--primary }
      This visualization demonstrates the fundamental components of a graph—nodes and edges—using a simple healthcare scenario. It features a patient (Sarah
      Chen) interacting with various healthcare entities including a provider (Dr. Martinez), a diagnosis (Type 2 Diabetes), medication (Metformin), and a
      facility (City Hospital).
@@ -210,7 +210,7 @@ Color scheme:
           style="border: 2px solid #e2e8f0; border-radius: 8px;">
   </iframe>
 
-  [View Fullscreen](../../sims/healthcare-graph-fundamentals/main.html){ .md-button }
+  [View Fullscreen](../sims/healthcare-graph-fundamentals/main.html){ .md-button }
 
   The MicroSim has been added to your mkdocs.yml navigation under "MicroSims > Healthcare Graph Fundamentals" and is ready to use!
 

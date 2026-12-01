@@ -1,9 +1,9 @@
 ---
 title: "Clinical Discovery Pipeline Timeline"
 description: "Interactive vis-timeline MicroSim for clinical discovery pipeline timeline."
-image: /sims/clinical-discovery-pipeline-timeline/clinical-discovery-pipeline-timeline.png
-og:image: /sims/clinical-discovery-pipeline-timeline/clinical-discovery-pipeline-timeline.png
-twitter:image: /sims/clinical-discovery-pipeline-timeline/clinical-discovery-pipeline-timeline.png
+image: sims/clinical-discovery-pipeline-timeline/clinical-discovery-pipeline-timeline.png
+og:image: sims/clinical-discovery-pipeline-timeline/clinical-discovery-pipeline-timeline.png
+twitter:image: sims/clinical-discovery-pipeline-timeline/clinical-discovery-pipeline-timeline.png
 social:
    cards: false
 quality_score: 75

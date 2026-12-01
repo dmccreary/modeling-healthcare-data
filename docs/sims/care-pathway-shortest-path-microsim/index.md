@@ -1,9 +1,9 @@
 ---
 title: "Care Pathway Shortest Path Interactive MicroSim"
 description: "Interactive p5.js MicroSim for care pathway shortest path interactive microsim."
-image: /sims/care-pathway-shortest-path-microsim/care-pathway-shortest-path-microsim.png
-og:image: /sims/care-pathway-shortest-path-microsim/care-pathway-shortest-path-microsim.png
-twitter:image: /sims/care-pathway-shortest-path-microsim/care-pathway-shortest-path-microsim.png
+image: sims/care-pathway-shortest-path-microsim/care-pathway-shortest-path-microsim.png
+og:image: sims/care-pathway-shortest-path-microsim/care-pathway-shortest-path-microsim.png
+twitter:image: sims/care-pathway-shortest-path-microsim/care-pathway-shortest-path-microsim.png
 social:
    cards: false
 quality_score: 70

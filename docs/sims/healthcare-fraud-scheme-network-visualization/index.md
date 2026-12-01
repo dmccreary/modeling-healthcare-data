@@ -1,9 +1,9 @@
 ---
 title: "Healthcare Fraud Scheme Network Visualization"
 description: "Interactive vis-network MicroSim for healthcare fraud scheme network visualization."
-image: /sims/healthcare-fraud-scheme-network-visualization/healthcare-fraud-scheme-network-visualization.png
-og:image: /sims/healthcare-fraud-scheme-network-visualization/healthcare-fraud-scheme-network-visualization.png
-twitter:image: /sims/healthcare-fraud-scheme-network-visualization/healthcare-fraud-scheme-network-visualization.png
+image: sims/healthcare-fraud-scheme-network-visualization/healthcare-fraud-scheme-network-visualization.png
+og:image: sims/healthcare-fraud-scheme-network-visualization/healthcare-fraud-scheme-network-visualization.png
+twitter:image: sims/healthcare-fraud-scheme-network-visualization/healthcare-fraud-scheme-network-visualization.png
 social:
    cards: false
 quality_score: 75

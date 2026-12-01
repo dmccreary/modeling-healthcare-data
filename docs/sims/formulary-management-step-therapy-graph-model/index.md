@@ -1,9 +1,9 @@
 ---
 title: "Formulary Management and Step Therapy Graph Model"
 description: "Interactive vis-network MicroSim for formulary management and step therapy graph model."
-image: /sims/formulary-management-step-therapy-graph-model/formulary-management-step-therapy-graph-model.png
-og:image: /sims/formulary-management-step-therapy-graph-model/formulary-management-step-therapy-graph-model.png
-twitter:image: /sims/formulary-management-step-therapy-graph-model/formulary-management-step-therapy-graph-model.png
+image: sims/formulary-management-step-therapy-graph-model/formulary-management-step-therapy-graph-model.png
+og:image: sims/formulary-management-step-therapy-graph-model/formulary-management-step-therapy-graph-model.png
+twitter:image: sims/formulary-management-step-therapy-graph-model/formulary-management-step-therapy-graph-model.png
 social:
    cards: false
 quality_score: 75

@@ -1,9 +1,9 @@
 ---
 title: "Bayesian Diagnostic Reasoning MicroSim"
 description: "Interactive p5.js MicroSim for bayesian diagnostic reasoning microsim."
-image: /sims/bayesian-diagnostic-reasoning/bayesian-diagnostic-reasoning.png
-og:image: /sims/bayesian-diagnostic-reasoning/bayesian-diagnostic-reasoning.png
-twitter:image: /sims/bayesian-diagnostic-reasoning/bayesian-diagnostic-reasoning.png
+image: sims/bayesian-diagnostic-reasoning/bayesian-diagnostic-reasoning.png
+og:image: sims/bayesian-diagnostic-reasoning/bayesian-diagnostic-reasoning.png
+twitter:image: sims/bayesian-diagnostic-reasoning/bayesian-diagnostic-reasoning.png
 social:
    cards: false
 quality_score: 70

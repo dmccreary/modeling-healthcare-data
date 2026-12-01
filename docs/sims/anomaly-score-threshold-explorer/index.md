@@ -1,9 +1,9 @@
 ---
 title: "Anomaly Score Threshold Explorer MicroSim"
 description: "Interactive p5.js MicroSim for anomaly score threshold explorer microsim."
-image: /sims/anomaly-score-threshold-explorer/anomaly-score-threshold-explorer.png
-og:image: /sims/anomaly-score-threshold-explorer/anomaly-score-threshold-explorer.png
-twitter:image: /sims/anomaly-score-threshold-explorer/anomaly-score-threshold-explorer.png
+image: sims/anomaly-score-threshold-explorer/anomaly-score-threshold-explorer.png
+og:image: sims/anomaly-score-threshold-explorer/anomaly-score-threshold-explorer.png
+twitter:image: sims/anomaly-score-threshold-explorer/anomaly-score-threshold-explorer.png
 social:
    cards: false
 quality_score: 70

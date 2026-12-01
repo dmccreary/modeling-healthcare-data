@@ -1,9 +1,9 @@
 ---
 title: "Authentication vs Authorization Comparison Infographic"
 description: "Interactive p5.js MicroSim for authentication vs authorization comparison infographic."
-image: /sims/authentication-authorization-comparison-infographic/authentication-authorization-comparison-infographic.png
-og:image: /sims/authentication-authorization-comparison-infographic/authentication-authorization-comparison-infographic.png
-twitter:image: /sims/authentication-authorization-comparison-infographic/authentication-authorization-comparison-infographic.png
+image: sims/authentication-authorization-comparison-infographic/authentication-authorization-comparison-infographic.png
+og:image: sims/authentication-authorization-comparison-infographic/authentication-authorization-comparison-infographic.png
+twitter:image: sims/authentication-authorization-comparison-infographic/authentication-authorization-comparison-infographic.png
 social:
    cards: false
 quality_score: 70

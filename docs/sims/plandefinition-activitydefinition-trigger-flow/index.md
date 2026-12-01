@@ -4,10 +4,12 @@ description: "Set a patient's age, BMI, and diagnosis status and watch a FHIR Pl
 status: validated
 validated_date: 2026-09-08
 quality_score: 100
-image: /sims/plandefinition-activitydefinition-trigger-flow/plandefinition-activitydefinition-trigger-flow.png
-og:image: /sims/plandefinition-activitydefinition-trigger-flow/plandefinition-activitydefinition-trigger-flow.png
+image: sims/plandefinition-activitydefinition-trigger-flow/plandefinition-activitydefinition-trigger-flow.png
+og:image: sims/plandefinition-activitydefinition-trigger-flow/plandefinition-activitydefinition-trigger-flow.png
 library: vis-network
 bloom_level: Apply
+social:
+   cards: false
 ---
 
 # PlanDefinition to ActivityDefinition Trigger Flow

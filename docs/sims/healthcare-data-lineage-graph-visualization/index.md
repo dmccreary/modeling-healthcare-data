@@ -1,9 +1,9 @@
 ---
 title: "Healthcare Data Lineage Graph Visualization"
 description: "Interactive vis-network MicroSim for healthcare data lineage graph visualization."
-image: /sims/healthcare-data-lineage-graph-visualization/healthcare-data-lineage-graph-visualization.png
-og:image: /sims/healthcare-data-lineage-graph-visualization/healthcare-data-lineage-graph-visualization.png
-twitter:image: /sims/healthcare-data-lineage-graph-visualization/healthcare-data-lineage-graph-visualization.png
+image: sims/healthcare-data-lineage-graph-visualization/healthcare-data-lineage-graph-visualization.png
+og:image: sims/healthcare-data-lineage-graph-visualization/healthcare-data-lineage-graph-visualization.png
+twitter:image: sims/healthcare-data-lineage-graph-visualization/healthcare-data-lineage-graph-visualization.png
 social:
    cards: false
 quality_score: 75

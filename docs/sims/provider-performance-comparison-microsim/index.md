@@ -1,9 +1,9 @@
 ---
 title: "Provider Performance Comparison MicroSim"
 description: "Interactive p5.js MicroSim for provider performance comparison microsim."
-image: /sims/provider-performance-comparison-microsim/provider-performance-comparison-microsim.png
-og:image: /sims/provider-performance-comparison-microsim/provider-performance-comparison-microsim.png
-twitter:image: /sims/provider-performance-comparison-microsim/provider-performance-comparison-microsim.png
+image: sims/provider-performance-comparison-microsim/provider-performance-comparison-microsim.png
+og:image: sims/provider-performance-comparison-microsim/provider-performance-comparison-microsim.png
+twitter:image: sims/provider-performance-comparison-microsim/provider-performance-comparison-microsim.png
 social:
    cards: false
 quality_score: 70

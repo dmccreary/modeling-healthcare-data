@@ -1,9 +1,9 @@
 ---
 title: "Claims Lifecycle Workflow with Graph Database Integration"
 description: "Interactive Mermaid MicroSim for claims lifecycle workflow with graph database integration."
-image: /sims/claims-lifecycle-workflow-graph-database-integration/claims-lifecycle-workflow-graph-database-integration.png
-og:image: /sims/claims-lifecycle-workflow-graph-database-integration/claims-lifecycle-workflow-graph-database-integration.png
-twitter:image: /sims/claims-lifecycle-workflow-graph-database-integration/claims-lifecycle-workflow-graph-database-integration.png
+image: sims/claims-lifecycle-workflow-graph-database-integration/claims-lifecycle-workflow-graph-database-integration.png
+og:image: sims/claims-lifecycle-workflow-graph-database-integration/claims-lifecycle-workflow-graph-database-integration.png
+twitter:image: sims/claims-lifecycle-workflow-graph-database-integration/claims-lifecycle-workflow-graph-database-integration.png
 social:
    cards: false
 quality_score: 75

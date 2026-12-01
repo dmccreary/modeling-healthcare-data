@@ -1,9 +1,9 @@
 ---
 title: "Link Prediction Scoring MicroSim"
 description: "Interactive p5.js MicroSim for link prediction scoring microsim."
-image: /sims/link-prediction-scoring/link-prediction-scoring.png
-og:image: /sims/link-prediction-scoring/link-prediction-scoring.png
-twitter:image: /sims/link-prediction-scoring/link-prediction-scoring.png
+image: sims/link-prediction-scoring/link-prediction-scoring.png
+og:image: sims/link-prediction-scoring/link-prediction-scoring.png
+twitter:image: sims/link-prediction-scoring/link-prediction-scoring.png
 social:
    cards: false
 quality_score: 70

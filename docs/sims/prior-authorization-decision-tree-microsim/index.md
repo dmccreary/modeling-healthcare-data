@@ -1,9 +1,9 @@
 ---
 title: "Prior Authorization Decision Tree Interactive MicroSim"
 description: "Interactive p5.js MicroSim for prior authorization decision tree interactive microsim."
-image: /sims/prior-authorization-decision-tree-microsim/prior-authorization-decision-tree-microsim.png
-og:image: /sims/prior-authorization-decision-tree-microsim/prior-authorization-decision-tree-microsim.png
-twitter:image: /sims/prior-authorization-decision-tree-microsim/prior-authorization-decision-tree-microsim.png
+image: sims/prior-authorization-decision-tree-microsim/prior-authorization-decision-tree-microsim.png
+og:image: sims/prior-authorization-decision-tree-microsim/prior-authorization-decision-tree-microsim.png
+twitter:image: sims/prior-authorization-decision-tree-microsim/prior-authorization-decision-tree-microsim.png
 social:
    cards: false
 quality_score: 70
